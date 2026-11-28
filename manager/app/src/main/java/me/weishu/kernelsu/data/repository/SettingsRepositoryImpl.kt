@@ -8,15 +8,6 @@ import androidx.core.content.edit
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
 import com.topjohnwu.superuser.ShellUtils
-import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.ksuApp
-import me.weishu.kernelsu.magica.BootCompletedReceiver
-import me.weishu.kernelsu.ui.UiMode
-import me.weishu.kernelsu.ui.screen.modulerepo.RepoSort
-import me.weishu.kernelsu.ui.util.execKsud
-import me.weishu.kernelsu.ui.util.getFeaturePersistValue
-import me.weishu.kernelsu.ui.util.getFeatureValue
-import me.weishu.kernelsu.ui.util.getFeatureStatus
 import java.security.SecureRandom
 
 private const val SETTINGS_PREFS = "settings"

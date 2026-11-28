@@ -15,7 +15,6 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.android.awaitFrame
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.ui.component.miuix.modifier.inspectDragGestures
 import kotlin.math.abs
 import kotlin.time.TimeSource
 

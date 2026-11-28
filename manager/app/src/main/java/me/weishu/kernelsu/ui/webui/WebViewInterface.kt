@@ -32,14 +32,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.ui.util.DownloadManager
-import me.weishu.kernelsu.ui.util.DownloadService
-import me.weishu.kernelsu.ui.util.createRootShell
-import me.weishu.kernelsu.ui.util.listModules
-import me.weishu.kernelsu.ui.util.resolveDownloadMimeType
-import me.weishu.kernelsu.ui.util.withNewRootShell
-import me.weishu.kernelsu.ui.webui.file.KsuIO
-import me.weishu.kernelsu.ui.webui.pm.KsuPm
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.ByteArrayInputStream

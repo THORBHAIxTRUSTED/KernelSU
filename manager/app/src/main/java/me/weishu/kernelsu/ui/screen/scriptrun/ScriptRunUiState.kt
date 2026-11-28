@@ -4,9 +4,6 @@ import android.net.Uri
 import android.os.Parcelable
 import androidx.compose.runtime.Immutable
 import kotlinx.parcelize.Parcelize
-import me.weishu.kernelsu.data.script.ParamError
-import me.weishu.kernelsu.data.script.PreparedScript
-import me.weishu.kernelsu.data.script.ScriptRunRecord
 
 /** Navigation argument of the script run page. */
 @Parcelize

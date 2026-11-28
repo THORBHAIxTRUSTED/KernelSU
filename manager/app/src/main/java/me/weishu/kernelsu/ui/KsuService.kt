@@ -7,7 +7,6 @@ import android.os.IBinder
 import android.os.UserManager
 import android.util.Log
 import com.topjohnwu.superuser.ipc.RootService
-import me.weishu.kernelsu.IKsuInterface
 import rikka.parcelablelist.ParcelableListSlice
 
 /**

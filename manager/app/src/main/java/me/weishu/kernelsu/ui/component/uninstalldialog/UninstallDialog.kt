@@ -1,8 +1,6 @@
 package me.weishu.kernelsu.ui.component.uninstalldialog
 
 import androidx.compose.runtime.Composable
-import me.weishu.kernelsu.ui.LocalUiMode
-import me.weishu.kernelsu.ui.UiMode
 
 @Composable
 fun UninstallDialog(

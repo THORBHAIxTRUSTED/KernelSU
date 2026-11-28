@@ -1,7 +1,6 @@
 package me.weishu.kernelsu.ui.screen.install
 
 import androidx.compose.runtime.Immutable
-import me.weishu.kernelsu.ui.util.LkmSelection
 
 enum class LkmVariant {
     KOWSU,

@@ -12,15 +12,6 @@ import androidx.compose.ui.text.withStyle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.lifecycle.viewmodel.compose.viewModel
-import me.weishu.kernelsu.ui.LocalUiMode
-import me.weishu.kernelsu.ui.UiMode
-import me.weishu.kernelsu.ui.navigation3.LocalNavigator
-import me.weishu.kernelsu.ui.util.SulogEntry
-import me.weishu.kernelsu.ui.util.SulogEventFilter
-import me.weishu.kernelsu.ui.util.SulogEventType
-import me.weishu.kernelsu.ui.util.SulogFile
-import me.weishu.kernelsu.ui.util.toSulogDisplayName
-import me.weishu.kernelsu.ui.viewmodel.SulogViewModel
 
 @Composable
 fun SulogScreen() {

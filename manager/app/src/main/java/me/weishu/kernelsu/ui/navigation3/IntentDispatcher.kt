@@ -18,16 +18,6 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.core.net.toUri
 import kotlinx.coroutines.channels.ReceiveChannel
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.data.repository.SettingsRepositoryImpl
-import me.weishu.kernelsu.data.script.ScriptRepository
-import me.weishu.kernelsu.ksuApp
-import me.weishu.kernelsu.ui.component.dialog.rememberConfirmDialog
-import me.weishu.kernelsu.ui.screen.flash.FlashIt
-import me.weishu.kernelsu.ui.screen.scriptrun.ScriptRunArg
-import me.weishu.kernelsu.ui.util.DownloadService
-import me.weishu.kernelsu.ui.util.getFileName
-import me.weishu.kernelsu.ui.webui.WebUIActivity
 
 private const val SCHEME_KSU = "ksu"
 private const val HOST_ACTION = "action"

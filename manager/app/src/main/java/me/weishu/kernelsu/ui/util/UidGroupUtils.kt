@@ -1,8 +1,5 @@
 package me.weishu.kernelsu.ui.util
 
-import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.ksuApp
-import me.weishu.kernelsu.ui.viewmodel.SuperUserViewModel
 import java.util.concurrent.ConcurrentHashMap
 
 private val PREFERRED_PKG_BY_SUID = mapOf(

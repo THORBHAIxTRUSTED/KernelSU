@@ -16,12 +16,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.data.registry.DownloadVerificationException
-import me.weishu.kernelsu.data.registry.RegistryDownloadStore
-import me.weishu.kernelsu.data.registry.copyForInstall
-import me.weishu.kernelsu.ksuApp
-import me.weishu.kernelsu.ui.util.removeAsRoot
 import java.io.File
 import java.io.IOException
 import java.nio.file.Files

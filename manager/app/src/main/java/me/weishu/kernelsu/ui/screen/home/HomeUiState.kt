@@ -1,8 +1,6 @@
 package me.weishu.kernelsu.ui.screen.home
 
 import androidx.compose.runtime.Immutable
-import me.weishu.kernelsu.KernelVersion
-import me.weishu.kernelsu.ui.util.module.LatestVersionInfo
 
 @Immutable
 data class HomeUiState(

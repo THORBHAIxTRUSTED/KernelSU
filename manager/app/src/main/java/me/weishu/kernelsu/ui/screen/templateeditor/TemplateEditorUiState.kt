@@ -1,8 +1,6 @@
 package me.weishu.kernelsu.ui.screen.templateeditor
 
 import androidx.compose.runtime.Immutable
-import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.data.model.TemplateInfo
 
 @Immutable
 data class TemplateEditorUiState(

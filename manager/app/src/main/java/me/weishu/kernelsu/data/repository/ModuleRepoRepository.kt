@@ -1,8 +1,5 @@
 package me.weishu.kernelsu.data.repository
 
-import me.weishu.kernelsu.data.model.RepoModuleDetail
-import me.weishu.kernelsu.data.model.RepoModuleList
-import me.weishu.kernelsu.data.registry.UpdateVerification
 
 interface ModuleRepoRepository {
     /** Index + module list; falls back to the last complete cached copy on failure. */

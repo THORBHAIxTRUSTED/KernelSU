@@ -1,8 +1,5 @@
 package me.weishu.kernelsu.ui.screen.sulog
 
-import me.weishu.kernelsu.ui.util.SulogEntry
-import me.weishu.kernelsu.ui.util.SulogEventFilter
-import me.weishu.kernelsu.ui.util.SulogFile
 
 data class SulogScreenState(
     val isLoading: Boolean = true,

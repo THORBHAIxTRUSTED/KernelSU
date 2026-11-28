@@ -8,13 +8,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.data.repository.TemplateRepository
-import me.weishu.kernelsu.data.repository.TemplateRepositoryImpl
-import me.weishu.kernelsu.profile.Capabilities
-import me.weishu.kernelsu.profile.Groups
-import me.weishu.kernelsu.ui.screen.template.TemplateUiState
-import me.weishu.kernelsu.ui.util.getAppProfileTemplate
 import org.json.JSONArray
 import org.json.JSONObject
 import java.text.Collator

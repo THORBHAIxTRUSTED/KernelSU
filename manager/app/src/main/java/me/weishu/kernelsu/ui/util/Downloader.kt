@@ -5,9 +5,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.data.registry.ExpectedFile
-import me.weishu.kernelsu.ksuApp
-import me.weishu.kernelsu.ui.util.module.LatestVersionInfo
 import okhttp3.Request
 
 /**

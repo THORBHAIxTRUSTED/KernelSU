@@ -2,9 +2,6 @@ package me.weishu.kernelsu.ui.component.profile
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.ui.LocalUiMode
-import me.weishu.kernelsu.ui.UiMode
 
 @Composable
 fun AppProfileConfig(

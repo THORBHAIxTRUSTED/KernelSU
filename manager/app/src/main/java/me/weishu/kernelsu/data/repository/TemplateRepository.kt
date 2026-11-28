@@ -1,6 +1,5 @@
 package me.weishu.kernelsu.data.repository
 
-import me.weishu.kernelsu.data.model.TemplateInfo
 
 interface TemplateRepository {
     suspend fun getTemplates(sync: Boolean): Result<List<TemplateInfo>>

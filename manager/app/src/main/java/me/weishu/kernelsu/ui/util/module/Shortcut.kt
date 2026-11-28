@@ -21,14 +21,6 @@ import androidx.core.graphics.scale
 import androidx.core.net.toUri
 import com.topjohnwu.superuser.io.SuFile
 import com.topjohnwu.superuser.io.SuFileInputStream
-import me.weishu.kernelsu.MainActivityKowsu
-import me.weishu.kernelsu.MainActivityOfficial
-import me.weishu.kernelsu.data.repository.SettingsRepositoryImpl
-import me.weishu.kernelsu.ui.screen.module.ShortcutType
-import me.weishu.kernelsu.ui.util.getRootShell
-import me.weishu.kernelsu.ui.util.isColorOS
-import me.weishu.kernelsu.ui.util.isHyperOS
-import me.weishu.kernelsu.ui.util.isMiui
 
 object Shortcut {
 

@@ -16,7 +16,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.res.stringResource
-import me.weishu.kernelsu.ui.component.KsuIsValid
 
 @Composable
 fun RebootDropdownItems(onItemClick: (String) -> Unit) {

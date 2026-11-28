@@ -13,18 +13,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.data.registry.DownloadVerificationException
-import me.weishu.kernelsu.data.script.ReleasedException
-import me.weishu.kernelsu.data.script.ScriptCommand
-import me.weishu.kernelsu.data.script.ScriptPackageException
-import me.weishu.kernelsu.data.script.ScriptRepository
-import me.weishu.kernelsu.data.script.UnverifiedScriptException
-import me.weishu.kernelsu.ksuApp
-import me.weishu.kernelsu.ui.screen.scriptrun.ScriptRunArg
-import me.weishu.kernelsu.ui.screen.scriptrun.ScriptRunPhase
-import me.weishu.kernelsu.ui.screen.scriptrun.ScriptRunUiState
-import me.weishu.kernelsu.ui.util.removeAsRoot
-import me.weishu.kernelsu.ui.util.runOneshotScript
 import java.util.UUID
 
 /** Prepares a one-shot script, collects its parameters and runs it once. */

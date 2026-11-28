@@ -3,8 +3,6 @@ package me.weishu.kernelsu.ui.webui.pm
 import android.content.pm.ApplicationInfo
 import android.webkit.JavascriptInterface
 import androidx.core.content.pm.PackageInfoCompat
-import me.weishu.kernelsu.data.model.AppInfo
-import me.weishu.kernelsu.ui.webui.webUIApps
 import org.json.JSONArray
 import org.json.JSONObject
 

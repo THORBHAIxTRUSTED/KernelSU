@@ -1,7 +1,6 @@
 package me.weishu.kernelsu.ui.component
 
 import androidx.compose.runtime.Composable
-import me.weishu.kernelsu.Natives
 
 @Composable
 fun KsuIsValid(
