@@ -131,6 +131,8 @@ jobs:
         working-directory: ./manager
 
     steps:
+      - name: Set KSU_GIT_VERSION
+        run: echo "KSU_GIT_VERSION=$(git rev-list --count HEAD)" >> $GITHUB_ENV
       - name: Checkout
         uses: actions/checkout@v7
         with:
@@ -173,8 +175,6 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v6
 
-      - - name: Set KSU_GIT_VERSION
-        run: echo "KSU_GIT_VERSION=$(git rev-list --count HEAD)" >> $GITHUB_ENV
       - name: Build with Gradle
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
