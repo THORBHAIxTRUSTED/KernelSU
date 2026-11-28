@@ -41,8 +41,8 @@ import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.BuildConfig
-import com.anthropic.cloud.R
+import me.weishu.kernelsu.BuildConfig
+import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.component.dialog.rememberLoadingDialog
 import me.weishu.kernelsu.ui.util.getBugreportFile
 import java.time.LocalDateTime

@@ -14,7 +14,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import com.anthropic.cloud.R
+import me.weishu.kernelsu.R
 
 @Composable
 fun HandleWebUIEventMaterial(

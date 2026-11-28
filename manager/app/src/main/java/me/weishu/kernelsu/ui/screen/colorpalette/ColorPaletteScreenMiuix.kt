@@ -77,7 +77,7 @@ import androidx.compose.ui.unit.sp
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
 import com.materialkolor.rememberDynamicColorScheme
-import com.anthropic.cloud.R
+import me.weishu.kernelsu.R
 import me.weishu.kernelsu.MainActivityKowsu
 import me.weishu.kernelsu.MainActivityOfficial
 import me.weishu.kernelsu.ui.component.bottombar.useNavigationRail

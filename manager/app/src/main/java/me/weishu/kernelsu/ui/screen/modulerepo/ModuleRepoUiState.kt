@@ -1,7 +1,7 @@
 package me.weishu.kernelsu.ui.screen.modulerepo
 
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.R
+import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.model.RepoModule
 import me.weishu.kernelsu.data.model.RepoModuleDetail
 import me.weishu.kernelsu.data.registry.UnsupportedSchemaException

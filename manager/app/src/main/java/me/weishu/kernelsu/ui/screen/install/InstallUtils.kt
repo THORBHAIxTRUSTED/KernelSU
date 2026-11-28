@@ -7,7 +7,7 @@ import android.provider.OpenableColumns
 import androidx.annotation.StringRes
 import kotlinx.parcelize.IgnoredOnParcel
 import kotlinx.parcelize.Parcelize
-import com.anthropic.cloud.R
+import me.weishu.kernelsu.R
 
 @Parcelize
 internal sealed class InstallMethod : Parcelable {
