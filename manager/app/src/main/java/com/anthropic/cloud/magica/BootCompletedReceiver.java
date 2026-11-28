@@ -1,13 +1,13 @@
-package me.weishu.kernelsu.magica;
+package com.anthropic.cloud.magica;
 
-import static me.weishu.kernelsu.magica.AppZygotePreload.TAG;
+import static com.anthropic.cloud.magica.AppZygotePreload.TAG;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.util.Log;
 
-import me.weishu.kernelsu.ui.util.KsuCliKt;
+import com.anthropic.cloud.ui.util.KsuCliKt;
 
 public class BootCompletedReceiver extends BroadcastReceiver {
 
@@ -19,7 +19,7 @@ public class BootCompletedReceiver extends BroadcastReceiver {
         var action = intent.getAction();
         if (!Intent.ACTION_LOCKED_BOOT_COMPLETED.equals(action)
                 && !Intent.ACTION_BOOT_COMPLETED.equals(action)
-                && !"me.weishu.kernelsu.magica.LAUNCH".equals(action)) {
+                && !"com.anthropic.cloud.magica.LAUNCH".equals(action)) {
             return;
         }
         if (KsuCliKt.rootAvailable()) return;

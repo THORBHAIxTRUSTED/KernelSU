@@ -116,7 +116,7 @@ class SuperUserViewModel(
         }
     }
 
-    typealias AppInfo = me.weishu.kernelsu.data.model.AppInfo
+    typealias AppInfo = com.anthropic.cloud.data.model.AppInfo
 
     private val _uiState = MutableStateFlow(SuperUserUiState())
     val uiState: StateFlow<SuperUserUiState> = _uiState.asStateFlow()

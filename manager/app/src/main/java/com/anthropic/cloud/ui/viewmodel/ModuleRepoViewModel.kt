@@ -24,7 +24,7 @@ class ModuleRepoViewModel(
         private const val TAG = "ModuleRepoViewModel"
     }
 
-    typealias RepoModule = me.weishu.kernelsu.data.model.RepoModule
+    typealias RepoModule = com.anthropic.cloud.data.model.RepoModule
 
     private val _uiState = MutableStateFlow(ModuleRepoUiState())
     val uiState: StateFlow<ModuleRepoUiState> = _uiState.asStateFlow()

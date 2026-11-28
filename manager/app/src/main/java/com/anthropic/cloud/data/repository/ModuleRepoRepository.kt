@@ -7,7 +7,7 @@ interface ModuleRepoRepository {
 
     /**
      * Detail (and readme) of a module in the current index. Fails with
-     * [me.weishu.kernelsu.data.registry.ModuleNotInIndexException] if it is not listed.
+     * [com.anthropic.cloud.data.registry.ModuleNotInIndexException] if it is not listed.
      */
     suspend fun fetchDetail(moduleId: String): Result<RepoModuleDetail>
 
