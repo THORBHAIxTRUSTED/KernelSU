@@ -51,6 +51,7 @@ jobs:
       with:
         workspaces: userspace/ksud
         cache-targets: false
+          cache-bin: false
 
     - uses: nttld/setup-ndk@v1
       id: setup-ndk
