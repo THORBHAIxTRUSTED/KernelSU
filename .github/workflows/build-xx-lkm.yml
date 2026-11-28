@@ -54,7 +54,7 @@ jobs:
 
     - name: Fetch and checkout xxKSU
       run: |
-        git remote add xx https://github.com/doubledashdot/sKernelSU
+        git remote add xx https://github.com/backslashxx/KernelSU
         git fetch xx master
         git checkout xx/master
 

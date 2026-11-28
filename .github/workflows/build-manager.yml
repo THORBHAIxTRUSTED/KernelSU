@@ -204,8 +204,6 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
 
       - name: Build with Gradle
-        env:
-          KSU_GIT_VERSION: 32768
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
             ./gradlew assembleRelease -PIS_PR_BUILD=true
