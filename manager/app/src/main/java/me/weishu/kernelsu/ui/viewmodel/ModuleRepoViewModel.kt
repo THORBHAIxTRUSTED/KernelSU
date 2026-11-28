@@ -13,7 +13,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.R
+import com.anthropic.cloud.R
 import me.weishu.kernelsu.data.registry.UnsupportedSchemaException
 import me.weishu.kernelsu.data.repository.ModuleRepoRepository
 import me.weishu.kernelsu.data.repository.ModuleRepoRepositoryImpl

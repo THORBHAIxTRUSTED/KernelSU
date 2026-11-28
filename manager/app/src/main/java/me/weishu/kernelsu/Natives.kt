@@ -1,5 +1,7 @@
 package me.weishu.kernelsu
 
+import com.anthropic.cloud.R
+
 import android.os.Parcelable
 import androidx.annotation.Keep
 import androidx.compose.runtime.Immutable

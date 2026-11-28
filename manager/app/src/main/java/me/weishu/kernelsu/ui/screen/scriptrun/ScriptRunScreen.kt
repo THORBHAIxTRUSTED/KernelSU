@@ -22,7 +22,7 @@ import androidx.navigationevent.NavigationEventInfo
 import androidx.navigationevent.compose.NavigationBackHandler
 import androidx.navigationevent.compose.rememberNavigationEventState
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.R
+import com.anthropic.cloud.R
 import me.weishu.kernelsu.data.script.ParamError
 import me.weishu.kernelsu.data.script.ScriptOutcome
 import me.weishu.kernelsu.data.script.ScriptParam

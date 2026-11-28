@@ -1,5 +1,7 @@
 package me.weishu.kernelsu
 
+import com.anthropic.cloud.BuildConfig
+
 import android.app.Application
 import android.content.pm.ApplicationInfo
 import android.os.Build

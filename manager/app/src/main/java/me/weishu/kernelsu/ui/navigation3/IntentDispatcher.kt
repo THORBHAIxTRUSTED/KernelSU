@@ -18,7 +18,7 @@ import androidx.core.net.toUri
 import kotlinx.coroutines.channels.ReceiveChannel
 import kotlinx.coroutines.launch
 import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.R
+import com.anthropic.cloud.R
 import me.weishu.kernelsu.data.repository.SettingsRepositoryImpl
 import me.weishu.kernelsu.data.script.ScriptRepository
 import me.weishu.kernelsu.ksuApp

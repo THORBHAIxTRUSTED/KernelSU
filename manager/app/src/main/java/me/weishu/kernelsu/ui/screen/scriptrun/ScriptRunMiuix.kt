@@ -42,7 +42,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import me.weishu.kernelsu.R
+import com.anthropic.cloud.R
 import me.weishu.kernelsu.data.script.PreparedScript
 import me.weishu.kernelsu.data.script.ScriptParam
 import me.weishu.kernelsu.ui.component.miuix.EditText

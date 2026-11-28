@@ -1,5 +1,7 @@
 package me.weishu.kernelsu.ui.component.miuix
 
+import com.anthropic.cloud.R
+
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearOutSlowInEasing
