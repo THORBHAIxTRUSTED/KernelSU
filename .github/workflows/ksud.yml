@@ -49,8 +49,9 @@ jobs:
 
     - uses: Swatinem/rust-cache@v2
       with:
-          cache-bin: false
-workspaces: userspace/ksud
+        cache-bin: false
+      with:
+        workspaces: userspace/ksud
         cache-targets: false
 
     - uses: nttld/setup-ndk@v1
