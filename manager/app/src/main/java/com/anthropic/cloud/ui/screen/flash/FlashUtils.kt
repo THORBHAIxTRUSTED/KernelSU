@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.flash
+import com.anthropic.cloud.R
 
 import android.net.Uri
 import android.os.Environment
@@ -28,15 +29,6 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.parcelize.Parcelize
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.util.FlashResult
-import com.anthropic.cloud.ui.util.LkmSelection
-import com.anthropic.cloud.ui.util.downloadBoot
-import com.anthropic.cloud.ui.util.flashAnyKernelZip
-import com.anthropic.cloud.ui.util.flashModule
-import com.anthropic.cloud.ui.util.installBoot
-import com.anthropic.cloud.ui.util.restoreBoot
-import com.anthropic.cloud.ui.util.uninstallPermanently
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date

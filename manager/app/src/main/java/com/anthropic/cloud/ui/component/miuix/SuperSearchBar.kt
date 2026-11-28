@@ -1,5 +1,4 @@
 package com.anthropic.cloud.ui.component.miuix
-
 import com.anthropic.cloud.R
 
 import androidx.compose.animation.AnimatedVisibility
@@ -69,7 +68,6 @@ import androidx.compose.ui.zIndex
 import androidx.navigationevent.NavigationEventInfo
 import androidx.navigationevent.compose.NavigationBackHandler
 import androidx.navigationevent.compose.rememberNavigationEventState
-import com.anthropic.cloud.ui.component.SearchStatus
 import top.yukonga.miuix.kmp.basic.Icon
 import top.yukonga.miuix.kmp.basic.InputField
 import top.yukonga.miuix.kmp.basic.Text

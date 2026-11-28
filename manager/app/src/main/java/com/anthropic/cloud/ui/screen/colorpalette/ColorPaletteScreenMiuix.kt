@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.colorpalette
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.content.ComponentName
@@ -77,15 +78,6 @@ import androidx.compose.ui.unit.sp
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
 import com.materialkolor.rememberDynamicColorScheme
-import com.anthropic.cloud.R
-import com.anthropic.cloud.MainActivityKowsu
-import com.anthropic.cloud.MainActivityOfficial
-import com.anthropic.cloud.ui.component.bottombar.useNavigationRail
-import com.anthropic.cloud.ui.component.miuix.ScaleDialog
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.theme.keyColorOptions
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
 import top.yukonga.miuix.kmp.basic.BasicComponent
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.Icon

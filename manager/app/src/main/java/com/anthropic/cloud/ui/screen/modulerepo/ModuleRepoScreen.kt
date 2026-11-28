@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.modulerepo
+import com.anthropic.cloud.R
 
 import android.content.Context
 import android.graphics.BitmapFactory
@@ -30,25 +31,6 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.RepoRelease
-import com.anthropic.cloud.data.registry.DownloadVerificationException
-import com.anthropic.cloud.data.registry.ExpectedFile
-import com.anthropic.cloud.data.registry.RegistryUrls
-import com.anthropic.cloud.data.script.ScriptRepository
-import com.anthropic.cloud.data.script.ScriptRunRecord
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.navigation3.Route
-import com.anthropic.cloud.ui.screen.flash.FlashIt
-import com.anthropic.cloud.ui.screen.scriptrun.ScriptRunArg
-import com.anthropic.cloud.ui.util.DownloadManager
-import com.anthropic.cloud.ui.util.download
-import com.anthropic.cloud.ui.viewmodel.ModuleRepoDetailViewModel
-import com.anthropic.cloud.ui.viewmodel.ModuleRepoViewModel
-import com.anthropic.cloud.ui.viewmodel.ModuleViewModel
 import okhttp3.Request
 import java.util.Locale
 import java.util.concurrent.ConcurrentHashMap

@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.superuser
+import com.anthropic.cloud.R
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
@@ -62,22 +63,6 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.AppInfo
-import com.anthropic.cloud.ui.component.AppIconImage
-import com.anthropic.cloud.ui.component.ListPopupDefaults
-import com.anthropic.cloud.ui.component.ScrollToTopOnChange
-import com.anthropic.cloud.ui.component.SearchStatus
-import com.anthropic.cloud.ui.component.miuix.SearchBarFake
-import com.anthropic.cloud.ui.component.miuix.SearchBox
-import com.anthropic.cloud.ui.component.miuix.SearchPager
-import com.anthropic.cloud.ui.component.statustag.StatusTag
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.theme.isInDarkTheme
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.ownerNameForUid
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
-import com.anthropic.cloud.ui.viewmodel.AppSortType
 import top.yukonga.miuix.kmp.basic.BasicComponent
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.DropdownImpl

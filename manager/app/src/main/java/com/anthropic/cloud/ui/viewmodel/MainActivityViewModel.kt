@@ -7,11 +7,6 @@ import androidx.lifecycle.ViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import com.anthropic.cloud.data.repository.SettingsRepository
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.theme.ThemeController
 
 class MainActivityViewModel(
     savedStateHandle: SavedStateHandle,

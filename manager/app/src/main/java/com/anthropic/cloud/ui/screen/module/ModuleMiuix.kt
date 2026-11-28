@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.module
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.app.Activity.RESULT_OK
@@ -99,27 +100,6 @@ import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.Module
-import com.anthropic.cloud.data.model.ModuleUpdateInfo
-import com.anthropic.cloud.data.repository.isSoftRebootPreferred
-import com.anthropic.cloud.ui.component.ListPopupDefaults
-import com.anthropic.cloud.ui.component.ObserveAsEvents
-import com.anthropic.cloud.ui.component.ScrollToTopOnChange
-import com.anthropic.cloud.ui.component.SearchStatus
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.component.dialog.rememberLoadingDialog
-import com.anthropic.cloud.ui.component.miuix.SearchBarFake
-import com.anthropic.cloud.ui.component.miuix.SearchBox
-import com.anthropic.cloud.ui.component.miuix.SearchPager
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.theme.LocalModuleDescriptionMaxLines
-import com.anthropic.cloud.ui.theme.isInDarkTheme
-import com.anthropic.cloud.ui.util.AppInfo
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.getFileName
-import com.anthropic.cloud.ui.util.reboot
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
 import top.yukonga.miuix.kmp.basic.ButtonDefaults
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.DropdownImpl

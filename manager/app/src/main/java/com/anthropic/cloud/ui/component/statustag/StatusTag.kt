@@ -3,8 +3,6 @@ package com.anthropic.cloud.ui.component.statustag
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
 
 @Composable
 fun StatusTag(

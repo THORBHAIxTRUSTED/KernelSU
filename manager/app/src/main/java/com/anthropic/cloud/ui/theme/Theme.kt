@@ -7,12 +7,6 @@ import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.staticCompositionLocalOf
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
-import com.anthropic.cloud.data.repository.SettingsRepository
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.util.LocalScrollAnimation
-import com.anthropic.cloud.ui.util.LocalShowSwitchIcon
 
 enum class ColorMode(val value: Int) {
     SYSTEM(0),

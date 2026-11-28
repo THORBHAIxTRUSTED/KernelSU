@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.templateeditor
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -29,13 +30,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedTextField
-import com.anthropic.cloud.ui.component.material.TopBarBackButton
-import com.anthropic.cloud.ui.component.material.expressiveTopAppBarColors
-import com.anthropic.cloud.ui.component.profile.RootProfileConfig
 
 @Composable
 fun TemplateEditorScreenMaterial(

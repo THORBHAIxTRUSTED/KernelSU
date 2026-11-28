@@ -1,7 +1,6 @@
 package com.anthropic.cloud.ui.screen.install
 
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.ui.util.LkmSelection
 
 enum class LkmVariant {
     KOWSU,

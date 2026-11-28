@@ -9,12 +9,6 @@ import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
-import com.anthropic.cloud.KernelSUApplication
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.theme.ColorMode
-import com.anthropic.cloud.ui.viewmodel.SettingsViewModel
 
 @Composable
 fun ColorPaletteScreen() {

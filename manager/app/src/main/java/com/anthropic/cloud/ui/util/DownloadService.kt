@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.util
+import com.anthropic.cloud.R
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -23,14 +24,6 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.registry.DownloadVerificationException
-import com.anthropic.cloud.data.registry.ExpectedFile
-import com.anthropic.cloud.data.registry.RegistryDownloadStore
-import com.anthropic.cloud.data.registry.RegistryUrls
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.util.module.Shortcut
 import okhttp3.Call
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -53,10 +46,10 @@ class DownloadService : Service() {
 
     companion object {
         const val CHANNEL_ID = "download_channel"
-        const val ACTION_DOWNLOAD = "com.anthropic.cloud.action.DOWNLOAD"
-        const val ACTION_CANCEL = "com.anthropic.cloud.action.CANCEL_DOWNLOAD"
-        const val ACTION_DISMISS_DOWNLOAD = "com.anthropic.cloud.action.DISMISS_DOWNLOAD"
-        const val ACTION_INSTALL_MODULE = "com.anthropic.cloud.action.INSTALL_MODULE"
+        const val ACTION_DOWNLOAD = "me.weishu.kernelsu.action.DOWNLOAD"
+        const val ACTION_CANCEL = "me.weishu.kernelsu.action.CANCEL_DOWNLOAD"
+        const val ACTION_DISMISS_DOWNLOAD = "me.weishu.kernelsu.action.DISMISS_DOWNLOAD"
+        const val ACTION_INSTALL_MODULE = "me.weishu.kernelsu.action.INSTALL_MODULE"
         const val EXTRA_URL = "url"
         const val EXTRA_TOKEN = "token"
         const val EXTRA_FILE_NAME = "fileName"

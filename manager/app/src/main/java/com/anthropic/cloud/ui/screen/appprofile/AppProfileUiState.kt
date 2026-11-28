@@ -1,8 +1,6 @@
 package com.anthropic.cloud.ui.screen.appprofile
 
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.ui.screen.superuser.GroupedApps
 
 @Immutable
 data class AppProfileUiState(

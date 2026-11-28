@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.scriptrun
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Box
@@ -42,15 +43,6 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.script.PreparedScript
-import com.anthropic.cloud.data.script.ScriptParam
-import com.anthropic.cloud.ui.component.miuix.EditText
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.ShellHighlightColors
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
-import com.anthropic.cloud.ui.util.rememberShellHighlight
 import top.yukonga.miuix.kmp.basic.BasicComponent
 import top.yukonga.miuix.kmp.basic.ButtonDefaults
 import top.yukonga.miuix.kmp.basic.Card

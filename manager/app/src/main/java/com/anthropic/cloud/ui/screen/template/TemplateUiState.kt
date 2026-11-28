@@ -1,7 +1,6 @@
 package com.anthropic.cloud.ui.screen.template
 
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.data.model.TemplateInfo
 
 @Immutable
 data class TemplateUiState(

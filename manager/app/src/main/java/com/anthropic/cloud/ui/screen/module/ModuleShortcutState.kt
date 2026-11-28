@@ -14,8 +14,6 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.data.model.Module
-import com.anthropic.cloud.ui.util.module.Shortcut
 
 @Stable
 class ModuleShortcutState internal constructor(

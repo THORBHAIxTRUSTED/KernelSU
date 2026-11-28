@@ -1,10 +1,5 @@
 package com.anthropic.cloud.ui.screen.templateeditor
 
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.data.model.TemplateInfo
-import com.anthropic.cloud.toRawFlags
-import com.anthropic.cloud.ui.util.getAppProfileTemplate
-import com.anthropic.cloud.ui.util.setAppProfileTemplate
 
 fun toNativeProfile(templateInfo: TemplateInfo): Natives.Profile {
     val allFlags = Natives.Profile.RootProfileFlag.entries

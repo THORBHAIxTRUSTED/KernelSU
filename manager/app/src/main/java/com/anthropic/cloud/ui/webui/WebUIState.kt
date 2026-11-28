@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.webui
+import com.anthropic.cloud.R
 
 import android.app.Activity
 import android.content.Intent
@@ -10,7 +11,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.topjohnwu.superuser.Shell
-import com.anthropic.cloud.R
 
 sealed class WebUIEvent {
     data object Loading : WebUIEvent()

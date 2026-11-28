@@ -1,4 +1,6 @@
 package com.anthropic.cloud.ui.viewmodel
+import com.anthropic.cloud.R
+import com.anthropic.cloud.BuildConfig
 
 import android.content.Context
 import android.content.SharedPreferences
@@ -13,21 +15,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.BuildConfig
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.data.repository.SettingsRepository
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.R
-import com.anthropic.cloud.getKernelVersion
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.screen.home.HomeUiState
-import com.anthropic.cloud.ui.screen.home.SystemInfo
-import com.anthropic.cloud.ui.screen.home.getManagerVersion
-import com.anthropic.cloud.ui.util.checkNewVersion
-import com.anthropic.cloud.ui.util.getSELinuxStatusRaw
-import com.anthropic.cloud.ui.util.module.LatestVersionInfo
-import com.anthropic.cloud.ui.util.resolveDeviceName
-import com.anthropic.cloud.ui.util.rootAvailable
 
 class HomeViewModel(
     private val settingsRepo: SettingsRepository = SettingsRepositoryImpl()

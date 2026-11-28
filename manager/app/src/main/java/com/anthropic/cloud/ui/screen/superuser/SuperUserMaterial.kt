@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.superuser
+import com.anthropic.cloud.R
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
@@ -61,18 +62,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.AppInfo
-import com.anthropic.cloud.ui.component.AppIconImage
-import com.anthropic.cloud.ui.component.ScrollToTopOnChange
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.SearchAppBar
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedItem
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.component.statustag.StatusTag
-import com.anthropic.cloud.ui.util.ownerNameForUid
-import com.anthropic.cloud.ui.viewmodel.AppSortType
 
 @Composable
 fun SuperUserPagerMaterial(

@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.choosekmidialog
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -20,9 +21,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.util.getCurrentKmi
-import com.anthropic.cloud.ui.util.getSupportedKmis
 import top.yukonga.miuix.kmp.basic.ButtonDefaults
 import top.yukonga.miuix.kmp.basic.TextButton
 import top.yukonga.miuix.kmp.overlay.OverlayDialog

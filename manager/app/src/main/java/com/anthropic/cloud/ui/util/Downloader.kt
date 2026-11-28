@@ -5,9 +5,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.data.registry.ExpectedFile
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.util.module.LatestVersionInfo
 import okhttp3.Request
 
 /**

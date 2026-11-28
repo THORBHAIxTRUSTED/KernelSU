@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.module
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.app.Activity.RESULT_OK
@@ -125,23 +126,6 @@ import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.Module
-import com.anthropic.cloud.data.model.ModuleUpdateInfo
-import com.anthropic.cloud.data.repository.isSoftRebootPreferred
-import com.anthropic.cloud.ui.component.ObserveAsEvents
-import com.anthropic.cloud.ui.component.ScrollToTopOnChange
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.component.dialog.rememberLoadingDialog
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.ExpressiveSwitch
-import com.anthropic.cloud.ui.component.material.SearchAppBar
-import com.anthropic.cloud.ui.component.material.SnackBarHost
-import com.anthropic.cloud.ui.component.material.TonalCard
-import com.anthropic.cloud.ui.component.statustag.StatusTag
-import com.anthropic.cloud.ui.theme.LocalModuleDescriptionMaxLines
-import com.anthropic.cloud.ui.util.AppInfo
-import com.anthropic.cloud.ui.util.reboot
 import top.yukonga.miuix.kmp.nav.gesture.WindowNavigationEventBridge
 
 @SuppressLint("StringFormatInvalid")

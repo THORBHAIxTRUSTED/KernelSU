@@ -1,10 +1,9 @@
 package com.anthropic.cloud.ui.util
+import com.anthropic.cloud.R
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.theme.LocalEnableOfficialLauncher
 
 object AppInfo {
     @Composable

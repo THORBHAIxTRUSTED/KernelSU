@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.executemoduleaction
+import com.anthropic.cloud.R
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.animateDpAsState
@@ -47,11 +48,6 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.KeyEventBlocker
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.FloatingActionButton
 import top.yukonga.miuix.kmp.basic.Icon

@@ -28,15 +28,6 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.webkit.WebViewAssetLoader
-import com.anthropic.cloud.data.registry.RegistryUrls
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.theme.isInDarkTheme
-import com.anthropic.cloud.ui.util.adjustLightnessArgb
-import com.anthropic.cloud.ui.util.cssColorFromArgb
-import com.anthropic.cloud.ui.util.ensureVisibleByMix
-import com.anthropic.cloud.ui.util.relativeLuminance
 import okhttp3.Headers.Companion.toHeaders
 import okhttp3.OkHttpClient
 import okhttp3.Request

@@ -1,6 +1,5 @@
 package com.anthropic.cloud.data.repository
 
-import com.anthropic.cloud.data.model.TemplateInfo
 
 interface TemplateRepository {
     suspend fun getTemplates(sync: Boolean): Result<List<TemplateInfo>>

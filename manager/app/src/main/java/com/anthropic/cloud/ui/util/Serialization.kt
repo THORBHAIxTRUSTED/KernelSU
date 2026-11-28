@@ -6,10 +6,6 @@ import kotlinx.serialization.KSerializer
 import kotlinx.serialization.builtins.ByteArraySerializer
 import kotlinx.serialization.encoding.Decoder
 import kotlinx.serialization.encoding.Encoder
-import com.anthropic.cloud.ui.screen.flash.FlashIt
-import com.anthropic.cloud.ui.screen.modulerepo.RepoModuleArg
-import com.anthropic.cloud.ui.screen.scriptrun.ScriptRunArg
-import com.anthropic.cloud.ui.viewmodel.TemplateViewModel
 
 object FlashItSerializer : BaseParcelableSerializer<FlashIt>(FlashIt::class.java)
 object RepoModuleArgSerializer : BaseParcelableSerializer<RepoModuleArg>(RepoModuleArg::class.java)

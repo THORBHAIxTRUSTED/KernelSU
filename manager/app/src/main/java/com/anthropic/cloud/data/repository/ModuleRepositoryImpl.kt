@@ -2,12 +2,6 @@ package com.anthropic.cloud.data.repository
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.data.model.Module
-import com.anthropic.cloud.data.model.ModuleUpdateInfo
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.util.isNetworkAvailable
-import com.anthropic.cloud.ui.util.listModules
-import com.anthropic.cloud.ui.util.module.sanitizeVersionString
 import okhttp3.Request
 import org.json.JSONArray
 import org.json.JSONObject

@@ -8,10 +8,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.data.model.RepoModuleDetail
-import com.anthropic.cloud.data.registry.ModuleNotInIndexException
-import com.anthropic.cloud.data.repository.ModuleRepoRepository
-import com.anthropic.cloud.data.repository.ModuleRepoRepositoryImpl
 
 /** Loads the registry detail (and README) of one module for the detail screen. */
 class ModuleRepoDetailViewModel(

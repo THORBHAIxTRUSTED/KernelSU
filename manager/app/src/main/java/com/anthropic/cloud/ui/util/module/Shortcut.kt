@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.util.module
+import com.anthropic.cloud.R
 
 import android.app.AppOpsManager
 import android.content.ComponentName
@@ -20,15 +21,6 @@ import androidx.core.graphics.scale
 import androidx.core.net.toUri
 import com.topjohnwu.superuser.io.SuFile
 import com.topjohnwu.superuser.io.SuFileInputStream
-import com.anthropic.cloud.MainActivityKowsu
-import com.anthropic.cloud.MainActivityOfficial
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.ui.screen.module.ShortcutType
-import com.anthropic.cloud.ui.util.getRootShell
-import com.anthropic.cloud.ui.util.isColorOS
-import com.anthropic.cloud.ui.util.isHyperOS
-import com.anthropic.cloud.ui.util.isMiui
 
 object Shortcut {
 

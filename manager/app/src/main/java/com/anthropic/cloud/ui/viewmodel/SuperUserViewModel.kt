@@ -18,18 +18,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.data.repository.SettingsRepository
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.data.repository.SuperUserRepository
-import com.anthropic.cloud.data.repository.SuperUserRepositoryImpl
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.component.SearchStatus
-import com.anthropic.cloud.ui.screen.superuser.GroupedApps
-import com.anthropic.cloud.ui.screen.superuser.SuperUserUiState
-import com.anthropic.cloud.ui.util.PinyinUtil
-import com.anthropic.cloud.ui.util.ownerNameForUid
-import com.anthropic.cloud.ui.util.pickPrimary
 import java.text.Collator
 import java.util.Locale
 
@@ -128,7 +116,7 @@ class SuperUserViewModel(
         }
     }
 
-    typealias AppInfo = com.anthropic.cloud.data.model.AppInfo
+    typealias AppInfo = me.weishu.kernelsu.data.model.AppInfo
 
     private val _uiState = MutableStateFlow(SuperUserUiState())
     val uiState: StateFlow<SuperUserUiState> = _uiState.asStateFlow()

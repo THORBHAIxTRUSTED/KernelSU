@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.module
+import com.anthropic.cloud.R
 
 import android.Manifest
 import android.content.Intent
@@ -22,20 +23,6 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.script.ScriptRepository
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.component.SearchStatus
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.navigation3.Route
-import com.anthropic.cloud.ui.screen.flash.FlashIt
-import com.anthropic.cloud.ui.screen.modulerepo.downloadFailureMessage
-import com.anthropic.cloud.ui.screen.scriptrun.ScriptRunArg
-import com.anthropic.cloud.ui.util.download
-import com.anthropic.cloud.ui.util.module.Shortcut
-import com.anthropic.cloud.ui.viewmodel.ModuleViewModel
-import com.anthropic.cloud.ui.webui.WebUIActivity
 
 @Composable
 fun ModulePager(

@@ -3,8 +3,6 @@ package com.anthropic.cloud.ui.screen.colorpalette
 import androidx.compose.runtime.Immutable
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
-import com.anthropic.cloud.ui.screen.settings.SettingsUiState
-import com.anthropic.cloud.ui.theme.ColorMode
 
 @Immutable
 data class ColorPaletteUiState(

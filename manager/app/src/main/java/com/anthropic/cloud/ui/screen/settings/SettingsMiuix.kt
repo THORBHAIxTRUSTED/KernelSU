@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.settings
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Spacer
@@ -46,15 +47,6 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.component.KsuIsValid
-import com.anthropic.cloud.ui.component.dialog.rememberLoadingDialog
-import com.anthropic.cloud.ui.component.miuix.SendLogDialog
-import com.anthropic.cloud.ui.component.uninstalldialog.UninstallDialog
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.Icon
 import top.yukonga.miuix.kmp.basic.MiuixScrollBehavior

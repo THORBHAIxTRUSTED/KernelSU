@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.rebootlistpopup
+import com.anthropic.cloud.R
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.PowerSettingsNew
@@ -15,8 +16,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.res.stringResource
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.KsuIsValid
 
 @Composable
 fun RebootDropdownItems(onItemClick: (String) -> Unit) {

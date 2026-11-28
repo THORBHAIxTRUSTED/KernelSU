@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.template
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -57,15 +58,6 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.TemplateInfo
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.SegmentedItem
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.component.material.SnackBarHost
-import com.anthropic.cloud.ui.component.material.TopBarBackButton
-import com.anthropic.cloud.ui.component.material.expressiveTopAppBarColors
-import com.anthropic.cloud.ui.component.statustag.StatusTag
 
 /**
  * @author weishu

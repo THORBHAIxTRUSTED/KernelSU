@@ -6,8 +6,6 @@ import androidx.annotation.Keep
 import androidx.compose.runtime.Immutable
 import kotlinx.parcelize.Parcelize
 import kotlinx.serialization.Serializable
-import com.anthropic.cloud.Natives.Profile.RootProfileFlag
-import com.anthropic.cloud.ui.util.rootAvailable
 
 /**
  * @author weishu

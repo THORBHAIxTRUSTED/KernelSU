@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.bottombar
+import com.anthropic.cloud.R
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -21,14 +22,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.LocalMainPagerState
-import com.anthropic.cloud.ui.component.FloatingBottomBar
-import com.anthropic.cloud.ui.component.FloatingBottomBarItem
-import com.anthropic.cloud.ui.theme.LocalEnableFloatingBottomBar
-import com.anthropic.cloud.ui.theme.LocalEnableFloatingBottomBarBlur
-import com.anthropic.cloud.ui.util.BlurredBar
 import top.yukonga.miuix.kmp.basic.Badge
 import top.yukonga.miuix.kmp.basic.BadgedBox
 import top.yukonga.miuix.kmp.basic.Icon

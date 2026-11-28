@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.home
+import com.anthropic.cloud.R
 
 import android.content.Intent
 import android.widget.Toast
@@ -20,14 +21,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.R
-import com.anthropic.cloud.magica.MagicaService
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.component.dialog.rememberLoadingDialog
-import com.anthropic.cloud.ui.navigation3.Navigator
-import com.anthropic.cloud.ui.navigation3.Route
-import com.anthropic.cloud.ui.viewmodel.HomeViewModel
 import kotlin.time.Duration.Companion.milliseconds
 
 @Composable

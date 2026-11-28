@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.appprofile
+import com.anthropic.cloud.R
 
 import android.widget.Toast
 import androidx.compose.material3.SnackbarHostState
@@ -16,19 +17,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.navigation3.Route
-import com.anthropic.cloud.ui.util.forceStopApp
-import com.anthropic.cloud.ui.util.getSepolicy
-import com.anthropic.cloud.ui.util.launchApp
-import com.anthropic.cloud.ui.util.restartApp
-import com.anthropic.cloud.ui.util.setSepolicy
-import com.anthropic.cloud.ui.viewmodel.SuperUserViewModel
-import com.anthropic.cloud.ui.viewmodel.getTemplateInfoById
 
 @Composable
 fun AppProfileScreen(uid: Int) {

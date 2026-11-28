@@ -1,8 +1,6 @@
 package com.anthropic.cloud.ui.viewmodel
 
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.theme.AppSettings
 
 @Immutable
 data class MainActivityUiState(

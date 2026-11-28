@@ -3,14 +3,6 @@ package com.anthropic.cloud.ui.navigation3
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 import kotlinx.serialization.Serializable
-import com.anthropic.cloud.ui.screen.flash.FlashIt
-import com.anthropic.cloud.ui.screen.modulerepo.RepoModuleArg
-import com.anthropic.cloud.ui.screen.scriptrun.ScriptRunArg
-import com.anthropic.cloud.ui.util.FlashItSerializer
-import com.anthropic.cloud.ui.util.RepoModuleArgSerializer
-import com.anthropic.cloud.ui.util.ScriptRunArgSerializer
-import com.anthropic.cloud.ui.util.TemplateInfoSerializer
-import com.anthropic.cloud.ui.viewmodel.TemplateViewModel
 import top.yukonga.miuix.kmp.nav.core.NavKey
 
 /**

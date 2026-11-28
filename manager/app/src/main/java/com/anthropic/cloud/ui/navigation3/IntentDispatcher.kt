@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.navigation3
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.content.Intent
@@ -17,17 +18,6 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.core.net.toUri
 import kotlinx.coroutines.channels.ReceiveChannel
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.data.script.ScriptRepository
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.screen.flash.FlashIt
-import com.anthropic.cloud.ui.screen.scriptrun.ScriptRunArg
-import com.anthropic.cloud.ui.util.DownloadService
-import com.anthropic.cloud.ui.util.getFileName
-import com.anthropic.cloud.ui.webui.WebUIActivity
 
 private const val SCHEME_KSU = "ksu"
 private const val HOST_ACTION = "action"

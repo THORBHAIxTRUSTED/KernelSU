@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.profile
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
@@ -26,14 +27,6 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.profile.Capabilities
-import com.anthropic.cloud.profile.Groups
-import com.anthropic.cloud.toRawFlags
-import com.anthropic.cloud.toRootProfileFlags
-import com.anthropic.cloud.ui.component.miuix.SuperEditArrow
-import com.anthropic.cloud.ui.util.isSepolicyValid
 import top.yukonga.miuix.kmp.basic.ButtonDefaults
 import top.yukonga.miuix.kmp.basic.TextButton
 import top.yukonga.miuix.kmp.basic.TextField

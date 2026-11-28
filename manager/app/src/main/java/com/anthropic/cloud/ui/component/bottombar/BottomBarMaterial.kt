@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.bottombar
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
@@ -26,9 +27,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.LocalMainPagerState
 
 @Composable
 fun BottomBarMaterial(navigationBadge: NavigationBadgeState) {

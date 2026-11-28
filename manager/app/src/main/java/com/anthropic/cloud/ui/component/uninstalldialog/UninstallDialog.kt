@@ -1,8 +1,6 @@
 package com.anthropic.cloud.ui.component.uninstalldialog
 
 import androidx.compose.runtime.Composable
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
 
 @Composable
 fun UninstallDialog(

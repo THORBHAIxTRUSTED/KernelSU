@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.rebootlistpopup
+import com.anthropic.cloud.R
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.MutableState
@@ -6,10 +7,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.KsuIsValid
-import com.anthropic.cloud.ui.component.ListPopupDefaults
-import com.anthropic.cloud.ui.component.miuix.DropdownItem
 import top.yukonga.miuix.kmp.basic.Icon
 import top.yukonga.miuix.kmp.basic.IconButton
 import top.yukonga.miuix.kmp.basic.ListPopupColumn

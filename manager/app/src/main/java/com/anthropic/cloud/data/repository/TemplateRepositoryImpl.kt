@@ -3,11 +3,6 @@ package com.anthropic.cloud.data.repository
 import android.util.Log
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.data.model.TemplateInfo
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.util.getAppProfileTemplate
-import com.anthropic.cloud.ui.util.listAppProfileTemplates
-import com.anthropic.cloud.ui.util.setAppProfileTemplate
 import okhttp3.Request
 import org.json.JSONArray
 import org.json.JSONObject

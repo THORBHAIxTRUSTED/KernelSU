@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.rebootlistpopup
+import com.anthropic.cloud.R
 
 import android.content.Context
 import android.os.Build
@@ -8,12 +9,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.util.reboot
 
 data class RebootListOption(
     @param:StringRes val labelRes: Int,

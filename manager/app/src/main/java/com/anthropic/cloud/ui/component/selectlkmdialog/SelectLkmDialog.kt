@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.selectlkmdialog
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
@@ -9,10 +10,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedRadioItem
-import com.anthropic.cloud.ui.screen.install.LkmVariant
 
 @Composable
 fun SelectLkmDialog(

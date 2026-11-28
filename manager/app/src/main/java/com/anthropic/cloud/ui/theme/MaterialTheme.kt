@@ -9,7 +9,6 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.view.WindowInsetsControllerCompat
-import com.anthropic.cloud.ui.webui.MonetColorsProvider
 
 @Composable
 fun MaterialKernelSUTheme(

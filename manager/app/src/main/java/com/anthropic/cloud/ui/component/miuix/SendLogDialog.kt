@@ -1,4 +1,6 @@
 package com.anthropic.cloud.ui.component.miuix
+import com.anthropic.cloud.R
+import com.anthropic.cloud.BuildConfig
 
 import android.content.Intent
 import android.net.Uri
@@ -24,10 +26,6 @@ import androidx.core.content.FileProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.BuildConfig
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.dialog.LoadingDialogHandle
-import com.anthropic.cloud.ui.util.getBugreportFile
 import top.yukonga.miuix.kmp.basic.Icon
 import top.yukonga.miuix.kmp.basic.Text
 import top.yukonga.miuix.kmp.basic.TextButton

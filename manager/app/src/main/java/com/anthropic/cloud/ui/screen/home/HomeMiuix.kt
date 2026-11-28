@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.home
+import com.anthropic.cloud.R
 
 import android.os.Build
 import androidx.compose.animation.AnimatedVisibility
@@ -55,19 +56,6 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.anthropic.cloud.KernelVersion
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.WarningLevel
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.component.miuix.WarningCard
-import com.anthropic.cloud.ui.component.rebootlistpopup.RebootListPopupMiuix
-import com.anthropic.cloud.ui.component.statustag.StatusTag
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.theme.isInDarkTheme
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.module.LatestVersionInfo
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
 import top.yukonga.miuix.kmp.basic.BasicComponent
 import top.yukonga.miuix.kmp.basic.ButtonDefaults
 import top.yukonga.miuix.kmp.basic.Card

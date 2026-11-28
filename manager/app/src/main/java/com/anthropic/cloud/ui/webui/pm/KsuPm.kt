@@ -3,8 +3,6 @@ package com.anthropic.cloud.ui.webui.pm
 import android.content.pm.ApplicationInfo
 import android.webkit.JavascriptInterface
 import androidx.core.content.pm.PackageInfoCompat
-import com.anthropic.cloud.data.model.AppInfo
-import com.anthropic.cloud.ui.webui.webUIApps
 import org.json.JSONArray
 import org.json.JSONObject
 

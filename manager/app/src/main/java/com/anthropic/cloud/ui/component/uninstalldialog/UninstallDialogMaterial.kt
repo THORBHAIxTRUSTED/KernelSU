@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.uninstalldialog
+import com.anthropic.cloud.R
 
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
@@ -9,16 +10,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.navigation3.Route
-import com.anthropic.cloud.ui.screen.flash.FlashIt
-import com.anthropic.cloud.ui.screen.flash.UninstallType
-import com.anthropic.cloud.ui.screen.flash.UninstallType.PERMANENT
-import com.anthropic.cloud.ui.screen.flash.UninstallType.RESTORE_STOCK_IMAGE
 
 @Composable
 fun UninstallDialogMaterial(

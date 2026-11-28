@@ -10,10 +10,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
-import com.anthropic.cloud.data.registry.DownloadVerificationException
-import com.anthropic.cloud.data.registry.ExpectedFile
-import com.anthropic.cloud.data.registry.RegistryUrls
-import com.anthropic.cloud.data.registry.canShareDownload
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicInteger
 

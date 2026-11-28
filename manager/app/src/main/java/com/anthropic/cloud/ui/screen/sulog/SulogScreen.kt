@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.sulog
+import com.anthropic.cloud.R
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -11,16 +12,6 @@ import androidx.compose.ui.text.withStyle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.util.SulogEntry
-import com.anthropic.cloud.ui.util.SulogEventFilter
-import com.anthropic.cloud.ui.util.SulogEventType
-import com.anthropic.cloud.ui.util.SulogFile
-import com.anthropic.cloud.ui.util.toSulogDisplayName
-import com.anthropic.cloud.ui.viewmodel.SulogViewModel
 
 @Composable
 fun SulogScreen() {

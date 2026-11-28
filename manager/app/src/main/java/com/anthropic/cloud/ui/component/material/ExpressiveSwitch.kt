@@ -14,7 +14,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.anthropic.cloud.ui.util.LocalShowSwitchIcon
 
 @Composable
 fun ExpressiveSwitch(

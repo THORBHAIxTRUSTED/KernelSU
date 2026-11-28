@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.profile
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -21,18 +22,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.profile.Capabilities
-import com.anthropic.cloud.profile.Groups
-import com.anthropic.cloud.toRawFlags
-import com.anthropic.cloud.toRootProfileFlags
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.component.material.SegmentedTextField
-import com.anthropic.cloud.ui.component.profile.dialogs.MultiSelectDialog
-import com.anthropic.cloud.ui.component.profile.dialogs.SingleSelectDialog
-import com.anthropic.cloud.ui.util.isSepolicyValid
 
 @Composable
 fun RootProfileConfigMaterial(

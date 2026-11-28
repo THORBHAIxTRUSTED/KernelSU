@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.viewmodel
+import com.anthropic.cloud.R
 
 import android.util.Log
 import androidx.lifecycle.ViewModel
@@ -12,19 +13,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.registry.DownloadVerificationException
-import com.anthropic.cloud.data.script.ReleasedException
-import com.anthropic.cloud.data.script.ScriptCommand
-import com.anthropic.cloud.data.script.ScriptPackageException
-import com.anthropic.cloud.data.script.ScriptRepository
-import com.anthropic.cloud.data.script.UnverifiedScriptException
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.screen.scriptrun.ScriptRunArg
-import com.anthropic.cloud.ui.screen.scriptrun.ScriptRunPhase
-import com.anthropic.cloud.ui.screen.scriptrun.ScriptRunUiState
-import com.anthropic.cloud.ui.util.removeAsRoot
-import com.anthropic.cloud.ui.util.runOneshotScript
 import java.util.UUID
 
 /** Prepares a one-shot script, collects its parameters and runs it once. */

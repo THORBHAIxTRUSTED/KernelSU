@@ -8,15 +8,6 @@ import androidx.core.content.edit
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
 import com.topjohnwu.superuser.ShellUtils
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.magica.BootCompletedReceiver
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.screen.modulerepo.RepoSort
-import com.anthropic.cloud.ui.util.execKsud
-import com.anthropic.cloud.ui.util.getFeaturePersistValue
-import com.anthropic.cloud.ui.util.getFeatureValue
-import com.anthropic.cloud.ui.util.getFeatureStatus
 import java.security.SecureRandom
 
 private const val SETTINGS_PREFS = "settings"

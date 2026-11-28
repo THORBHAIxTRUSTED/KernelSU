@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.templateeditor
+import com.anthropic.cloud.R
 
 import android.widget.Toast
 import androidx.compose.runtime.Composable
@@ -10,14 +11,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.dropUnlessResumed
-import com.anthropic.cloud.R
-import com.anthropic.cloud.toOrdinalList
-import com.anthropic.cloud.toRootProfileFlags
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.util.deleteAppProfileTemplate
-import com.anthropic.cloud.ui.viewmodel.TemplateViewModel
 
 @Composable
 fun TemplateEditorScreen(template: TemplateViewModel.TemplateInfo, readOnly: Boolean) {

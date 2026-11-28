@@ -4,9 +4,6 @@ import android.os.Parcelable
 import android.util.Log
 import androidx.compose.runtime.Immutable
 import kotlinx.parcelize.Parcelize
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.profile.Capabilities
-import com.anthropic.cloud.profile.Groups
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.Locale

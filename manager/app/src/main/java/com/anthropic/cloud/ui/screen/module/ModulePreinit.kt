@@ -1,8 +1,7 @@
 package com.anthropic.cloud.ui.screen.module
+import com.anthropic.cloud.R
 
 import androidx.annotation.StringRes
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.Module
 
 /** Message for a module whose preinit actions will not run on the next boot, null otherwise. */
 @StringRes

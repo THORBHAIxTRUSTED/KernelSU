@@ -16,12 +16,6 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.core.net.toUri
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.Navigator
-import com.anthropic.cloud.ui.navigation3.Route
-import com.anthropic.cloud.ui.viewmodel.SettingsViewModel
-import com.anthropic.cloud.ui.webui.WebUIActivity
 
 @Composable
 fun SettingPager(

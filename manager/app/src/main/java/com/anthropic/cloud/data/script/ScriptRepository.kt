@@ -1,4 +1,5 @@
 package com.anthropic.cloud.data.script
+import com.anthropic.cloud.BuildConfig
 
 import android.content.ContentResolver
 import android.content.Context
@@ -15,13 +16,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.BuildConfig
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.data.registry.DownloadVerificationException
-import com.anthropic.cloud.data.registry.RegistryDownloadStore
-import com.anthropic.cloud.data.registry.copyForInstall
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.util.removeAsRoot
 import java.io.File
 import java.io.IOException
 import java.nio.file.Files

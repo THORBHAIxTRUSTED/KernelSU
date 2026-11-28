@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.colorpalette
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.content.ComponentName
@@ -92,21 +93,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.bottombar.useNavigationRail
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.ExpressiveToggleButton
-import com.anthropic.cloud.MainActivityKowsu
-import com.anthropic.cloud.MainActivityOfficial
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedDropdownItem
-import com.anthropic.cloud.ui.component.material.SegmentedSwitchItem
-import com.anthropic.cloud.ui.component.material.TonalCard
-import com.anthropic.cloud.ui.component.material.TopBarBackButton
-import com.anthropic.cloud.ui.component.material.expressiveTopAppBarColors
-import com.anthropic.cloud.ui.theme.ColorMode
-import com.anthropic.cloud.ui.theme.keyColorOptions
-import com.anthropic.cloud.ui.theme.rememberKernelSUColorScheme
 import kotlin.math.roundToInt
 
 @Composable

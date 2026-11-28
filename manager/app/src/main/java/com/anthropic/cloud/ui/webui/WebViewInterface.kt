@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.webui
+import com.anthropic.cloud.R
 
 import android.app.Activity
 import android.app.NotificationChannel
@@ -31,15 +32,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.util.DownloadManager
-import com.anthropic.cloud.ui.util.DownloadService
-import com.anthropic.cloud.ui.util.createRootShell
-import com.anthropic.cloud.ui.util.listModules
-import com.anthropic.cloud.ui.util.resolveDownloadMimeType
-import com.anthropic.cloud.ui.util.withNewRootShell
-import com.anthropic.cloud.ui.webui.file.KsuIO
-import com.anthropic.cloud.ui.webui.pm.KsuPm
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.ByteArrayInputStream

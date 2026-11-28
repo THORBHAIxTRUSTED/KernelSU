@@ -1,4 +1,4 @@
-package com.anthropic.cloud.magica;
+package me.weishu.kernelsu.magica;
 
 import android.app.Service;
 import android.content.Intent;

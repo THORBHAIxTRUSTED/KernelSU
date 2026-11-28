@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.install
+import com.anthropic.cloud.R
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
@@ -41,18 +42,6 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.SegmentedCheckboxItem
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedDropdownItem
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.component.material.SegmentedRadioItem
-import com.anthropic.cloud.ui.component.material.SnackBarHost
-import com.anthropic.cloud.ui.component.material.TopBarBackButton
-import com.anthropic.cloud.ui.component.material.expressiveTopAppBarColors
-import com.anthropic.cloud.ui.util.LkmSelection
 
 /**
  * @author weishu

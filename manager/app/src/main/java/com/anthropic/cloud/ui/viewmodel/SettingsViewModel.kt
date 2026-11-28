@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.viewmodel
+import com.anthropic.cloud.R
 
 import android.system.OsConstants
 import android.widget.Toast
@@ -11,14 +12,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.repository.SettingsRepository
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.screen.settings.SettingsUiState
-import com.anthropic.cloud.ui.theme.ColorMode
-import com.anthropic.cloud.ui.util.isWebuiModuleInstalled
 
 class SettingsViewModel(
     private val repo: SettingsRepository = SettingsRepositoryImpl()

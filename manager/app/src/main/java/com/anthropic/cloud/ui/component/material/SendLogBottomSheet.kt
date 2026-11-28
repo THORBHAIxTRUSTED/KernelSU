@@ -1,4 +1,6 @@
 package com.anthropic.cloud.ui.component.material
+import com.anthropic.cloud.R
+import com.anthropic.cloud.BuildConfig
 
 import android.content.Context
 import android.content.ContextWrapper
@@ -41,10 +43,6 @@ import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.BuildConfig
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.dialog.rememberLoadingDialog
-import com.anthropic.cloud.ui.util.getBugreportFile
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 import top.yukonga.miuix.kmp.nav.gesture.WindowNavigationEventBridge

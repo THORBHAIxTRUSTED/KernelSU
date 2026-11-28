@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.viewmodel
+import com.anthropic.cloud.R
 
 import android.util.Log
 import android.widget.Toast
@@ -13,18 +14,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.registry.UnsupportedSchemaException
-import com.anthropic.cloud.data.repository.ModuleRepoRepository
-import com.anthropic.cloud.data.repository.ModuleRepoRepositoryImpl
-import com.anthropic.cloud.data.repository.SettingsRepository
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.component.SearchStatus
-import com.anthropic.cloud.ui.screen.modulerepo.ModuleRepoUiState
-import com.anthropic.cloud.ui.screen.modulerepo.RepoSort
-import com.anthropic.cloud.ui.util.PinyinUtil
-import com.anthropic.cloud.ui.util.isNetworkAvailable
 
 class ModuleRepoViewModel(
     private val repo: ModuleRepoRepository = ModuleRepoRepositoryImpl(),
@@ -35,7 +24,7 @@ class ModuleRepoViewModel(
         private const val TAG = "ModuleRepoViewModel"
     }
 
-    typealias RepoModule = com.anthropic.cloud.data.model.RepoModule
+    typealias RepoModule = me.weishu.kernelsu.data.model.RepoModule
 
     private val _uiState = MutableStateFlow(ModuleRepoUiState())
     val uiState: StateFlow<ModuleRepoUiState> = _uiState.asStateFlow()

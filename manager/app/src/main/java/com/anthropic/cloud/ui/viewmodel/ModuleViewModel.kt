@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.viewmodel
+import com.anthropic.cloud.R
 
 import android.os.SystemClock
 import android.util.Log
@@ -21,32 +22,10 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.Module
-import com.anthropic.cloud.data.model.ModuleUpdateInfo
-import com.anthropic.cloud.data.registry.UpdateVerification
-import com.anthropic.cloud.data.repository.ModuleRepoRepository
-import com.anthropic.cloud.data.repository.ModuleRepoRepositoryImpl
-import com.anthropic.cloud.data.repository.ModuleRepository
-import com.anthropic.cloud.data.repository.ModuleRepositoryImpl
-import com.anthropic.cloud.data.repository.SettingsRepository
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.component.SearchStatus
-import com.anthropic.cloud.ui.screen.module.ModuleConfirmDialogState
-import com.anthropic.cloud.ui.screen.module.ModuleConfirmRequest
-import com.anthropic.cloud.ui.screen.module.ModuleEffect
-import com.anthropic.cloud.ui.screen.module.ModuleUiState
-import com.anthropic.cloud.ui.util.PinyinUtil
-import com.anthropic.cloud.ui.util.hasMagisk
 import okhttp3.Request
 import java.text.Collator
 import java.util.Locale
 import kotlin.time.Duration.Companion.milliseconds
-import com.anthropic.cloud.ui.util.toggleModule as toggleModuleUtil
-import com.anthropic.cloud.ui.util.undoUninstallModule as undoUninstallModuleUtil
-import com.anthropic.cloud.ui.util.uninstallModule as uninstallModuleUtil
 
 class ModuleViewModel(
     private val repo: ModuleRepository = ModuleRepositoryImpl(),

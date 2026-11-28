@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.appprofile
+import com.anthropic.cloud.R
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
@@ -57,23 +58,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.AppIconImage
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.ExpressiveToggleButton
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.component.material.SegmentedSwitchItem
-import com.anthropic.cloud.ui.component.material.SnackBarHost
-import com.anthropic.cloud.ui.component.material.TopBarBackButton
-import com.anthropic.cloud.ui.component.material.expressiveTopAppBarColors
-import com.anthropic.cloud.ui.component.profile.AppProfileConfig
-import com.anthropic.cloud.ui.component.profile.RootProfileConfig
-import com.anthropic.cloud.ui.component.profile.TemplateConfig
-import com.anthropic.cloud.ui.component.statustag.StatusTag
-import com.anthropic.cloud.ui.util.ownerNameForUid
-import com.anthropic.cloud.ui.viewmodel.SuperUserViewModel
 
 /**
  * @author weishu

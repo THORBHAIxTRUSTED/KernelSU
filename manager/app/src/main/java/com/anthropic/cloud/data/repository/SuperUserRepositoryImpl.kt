@@ -15,14 +15,6 @@ import com.topjohnwu.superuser.ipc.RootService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.IKsuInterface
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.data.model.AppInfo
-import com.anthropic.cloud.data.model.WEBVIEW_ZYGOTE_PROFILE_KEY
-import com.anthropic.cloud.data.model.WEBVIEW_ZYGOTE_UID
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.KsuService
-import com.anthropic.cloud.ui.util.KsuCli
 import kotlin.coroutines.resume
 
 class SuperUserRepositoryImpl : SuperUserRepository {

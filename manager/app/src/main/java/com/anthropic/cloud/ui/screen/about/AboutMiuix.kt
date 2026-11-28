@@ -56,13 +56,6 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.flow.onEach
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.miuix.effect.BgEffectBackground
-import com.anthropic.cloud.ui.component.miuix.effect.ColorBlendToken
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.theme.isInDarkTheme
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.CardDefaults
 import top.yukonga.miuix.kmp.basic.Icon

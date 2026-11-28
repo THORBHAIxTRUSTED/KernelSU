@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.install
+import com.anthropic.cloud.R
 
 import android.app.Activity
 import android.content.Intent
@@ -22,26 +23,6 @@ import androidx.lifecycle.compose.dropUnlessResumed
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.getKernelVersion
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.component.choosekmidialog.ChooseKmiDialog
-import com.anthropic.cloud.ui.component.dialog.DownloadDialog
-import com.anthropic.cloud.ui.component.dialog.rememberLoadingDialog
-import com.anthropic.cloud.ui.component.selectlkmdialog.SelectLkmDialog
-import com.anthropic.cloud.ui.component.selectlkmdialog.SelectLkmDialogMiuix
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.navigation3.Route
-import com.anthropic.cloud.ui.screen.flash.FlashIt
-import com.anthropic.cloud.ui.util.LkmSelection
-import com.anthropic.cloud.ui.util.getAvailablePartitions
-import com.anthropic.cloud.ui.util.getCurrentKmi
-import com.anthropic.cloud.ui.util.getDefaultPartition
-import com.anthropic.cloud.ui.util.getSlotSuffix
-import com.anthropic.cloud.ui.util.isAbDevice
-import com.anthropic.cloud.ui.util.probeRemoteBootPartitions
-import com.anthropic.cloud.ui.util.rootAvailable
 import top.yukonga.miuix.kmp.basic.SnackbarHostState as MiuixSnackbarHostState
 
 @Composable

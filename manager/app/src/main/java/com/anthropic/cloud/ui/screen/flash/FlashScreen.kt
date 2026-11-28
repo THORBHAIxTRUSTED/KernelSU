@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.flash
+import com.anthropic.cloud.R
 
 import android.widget.Toast
 import androidx.compose.material3.SnackbarHostState
@@ -18,13 +19,6 @@ import androidx.navigationevent.compose.rememberNavigationEventState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.repository.isSoftRebootPreferred
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.util.reboot
 
 @Composable
 fun FlashScreen(flashIt: FlashIt, onBackEnabledChange: (Boolean) -> Unit) {

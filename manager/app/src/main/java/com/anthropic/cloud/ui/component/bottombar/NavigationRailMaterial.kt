@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.bottombar
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.WindowInsets
@@ -37,10 +38,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.repository.SettingsRepositoryImpl
-import com.anthropic.cloud.ui.LocalMainPagerState
 
 @Composable
 fun NavigationRailMaterial(

@@ -63,14 +63,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.util.fastCoerceIn
 import androidx.compose.ui.util.lerp
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.ui.component.liquid.InnerShadow
-import com.anthropic.cloud.ui.component.liquid.innerShadow
-import com.anthropic.cloud.ui.component.liquid.lens
-import com.anthropic.cloud.ui.component.liquid.rememberCombinedBackdrop
-import com.anthropic.cloud.ui.component.liquid.vibrancy
-import com.anthropic.cloud.ui.component.miuix.animation.DampedDragAnimation
-import com.anthropic.cloud.ui.component.miuix.animation.InteractiveHighlight
-import com.anthropic.cloud.ui.theme.isInDarkTheme
 import top.yukonga.miuix.kmp.blur.Backdrop
 import top.yukonga.miuix.kmp.blur.blur
 import top.yukonga.miuix.kmp.blur.drawBackdrop

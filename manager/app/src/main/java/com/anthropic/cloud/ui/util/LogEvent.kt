@@ -4,8 +4,6 @@ import android.content.Context
 import android.os.Build
 import android.system.Os
 import com.topjohnwu.superuser.ShellUtils
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.ui.screen.home.getManagerVersion
 import java.io.File
 import java.io.FileWriter
 import java.io.PrintWriter

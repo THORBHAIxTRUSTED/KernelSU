@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.home
+import com.anthropic.cloud.R
 
 import android.os.Build
 import androidx.compose.animation.AnimatedVisibility
@@ -63,21 +64,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.KernelVersion
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.WarningLevel
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.component.material.TonalCard
-import com.anthropic.cloud.ui.component.material.expressiveTopAppBarColors
-import com.anthropic.cloud.ui.component.rebootlistpopup.RebootListPopup
-import com.anthropic.cloud.ui.component.statustag.StatusTag
-import com.anthropic.cloud.ui.theme.LocalClassicUi
-import com.anthropic.cloud.ui.util.getModuleCount
-import com.anthropic.cloud.ui.util.getSuperuserCount
 
 @Composable
 fun HomePagerMaterial(
@@ -835,7 +821,7 @@ private fun previewHomeScreenState(
     isSafeMode = isSafeMode,
     isLateLoadMode = isLateLoadMode,
     checkUpdateEnabled = false,
-    latestVersionInfo = com.anthropic.cloud.ui.util.module.LatestVersionInfo(),
+    latestVersionInfo = me.weishu.kernelsu.ui.util.module.LatestVersionInfo(),
     currentManagerVersionCode = 10000,
     systemInfo = previewSystemInfo.copy(selinuxStatus = selinuxStatus),
     kernelUAPIVersion = 1,

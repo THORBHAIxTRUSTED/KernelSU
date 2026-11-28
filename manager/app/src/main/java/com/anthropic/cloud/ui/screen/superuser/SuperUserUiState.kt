@@ -3,9 +3,6 @@ package com.anthropic.cloud.ui.screen.superuser
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.Stable
 import androidx.compose.ui.graphics.Color
-import com.anthropic.cloud.data.model.AppInfo
-import com.anthropic.cloud.ui.component.SearchStatus
-import com.anthropic.cloud.ui.viewmodel.AppSortConfig
 
 @Immutable
 data class GroupedApps(

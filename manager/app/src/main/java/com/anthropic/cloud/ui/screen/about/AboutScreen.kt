@@ -1,15 +1,11 @@
 package com.anthropic.cloud.ui.screen.about
+import com.anthropic.cloud.R
+import com.anthropic.cloud.BuildConfig
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.dropUnlessResumed
-import com.anthropic.cloud.BuildConfig
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.util.AppInfo
 
 @Composable
 fun AboutScreen() {

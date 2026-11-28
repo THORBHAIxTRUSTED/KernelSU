@@ -1,12 +1,7 @@
 package com.anthropic.cloud.ui.screen.modulerepo
+import com.anthropic.cloud.R
 
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.RepoModule
-import com.anthropic.cloud.data.model.RepoModuleDetail
-import com.anthropic.cloud.data.registry.UnsupportedSchemaException
-import com.anthropic.cloud.data.script.ScriptRunRecord
-import com.anthropic.cloud.ui.component.SearchStatus
 import java.text.Collator
 import java.util.Locale
 

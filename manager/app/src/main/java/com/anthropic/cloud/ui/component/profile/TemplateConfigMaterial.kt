@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.profile
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -13,14 +14,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.component.profile.dialogs.SingleSelectDialog
-import com.anthropic.cloud.ui.util.listAppProfileTemplates
-import com.anthropic.cloud.ui.util.setSepolicy
-import com.anthropic.cloud.ui.viewmodel.getTemplateInfoById
 
 private data class TemplateOption(
     val id: String,

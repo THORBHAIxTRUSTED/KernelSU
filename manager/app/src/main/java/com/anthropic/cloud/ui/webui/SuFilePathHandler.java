@@ -1,4 +1,4 @@
-package com.anthropic.cloud.ui.webui;
+package me.weishu.kernelsu.ui.webui;
 
 import android.content.Context;
 import android.content.SharedPreferences;

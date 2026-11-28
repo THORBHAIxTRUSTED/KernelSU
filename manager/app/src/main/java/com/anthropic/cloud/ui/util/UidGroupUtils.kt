@@ -1,8 +1,5 @@
 package com.anthropic.cloud.ui.util
 
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.ksuApp
-import com.anthropic.cloud.ui.viewmodel.SuperUserViewModel
 import java.util.concurrent.ConcurrentHashMap
 
 private val PREFERRED_PKG_BY_SUID = mapOf(

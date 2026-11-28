@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.anthropic.cloud.ui.webui;
+package me.weishu.kernelsu.ui.webui;
 
 import java.net.URLConnection;
 

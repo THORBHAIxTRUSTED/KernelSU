@@ -1,8 +1,5 @@
 package com.anthropic.cloud.data.repository
 
-import com.anthropic.cloud.data.model.RepoModuleDetail
-import com.anthropic.cloud.data.model.RepoModuleList
-import com.anthropic.cloud.data.registry.UpdateVerification
 
 interface ModuleRepoRepository {
     /** Index + module list; falls back to the last complete cached copy on failure. */
@@ -10,7 +7,7 @@ interface ModuleRepoRepository {
 
     /**
      * Detail (and readme) of a module in the current index. Fails with
-     * [com.anthropic.cloud.data.registry.ModuleNotInIndexException] if it is not listed.
+     * [me.weishu.kernelsu.data.registry.ModuleNotInIndexException] if it is not listed.
      */
     suspend fun fetchDetail(moduleId: String): Result<RepoModuleDetail>
 

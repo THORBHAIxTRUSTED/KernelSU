@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.template
+import com.anthropic.cloud.R
 
 import android.content.ClipData
 import androidx.compose.material3.SnackbarHostState
@@ -15,13 +16,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
-import com.anthropic.cloud.ui.navigation3.LocalNavigator
-import com.anthropic.cloud.ui.navigation3.Route
-import com.anthropic.cloud.ui.util.isNetworkAvailable
-import com.anthropic.cloud.ui.viewmodel.TemplateViewModel
 import top.yukonga.miuix.kmp.basic.SnackbarHostState as MiuixSnackbarHostState
 
 @Composable

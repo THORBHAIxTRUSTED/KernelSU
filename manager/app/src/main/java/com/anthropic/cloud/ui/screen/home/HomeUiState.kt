@@ -1,8 +1,6 @@
 package com.anthropic.cloud.ui.screen.home
 
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.KernelVersion
-import com.anthropic.cloud.ui.util.module.LatestVersionInfo
 
 @Immutable
 data class HomeUiState(

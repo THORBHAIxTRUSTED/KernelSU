@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.install
+import com.anthropic.cloud.R
 
 import android.content.Context
 import android.net.Uri
@@ -7,7 +8,6 @@ import android.provider.OpenableColumns
 import androidx.annotation.StringRes
 import kotlinx.parcelize.IgnoredOnParcel
 import kotlinx.parcelize.Parcelize
-import com.anthropic.cloud.R
 
 @Parcelize
 internal sealed class InstallMethod : Parcelable {

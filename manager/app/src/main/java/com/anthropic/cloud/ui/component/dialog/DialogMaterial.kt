@@ -1,5 +1,4 @@
 package com.anthropic.cloud.ui.component.dialog
-
 import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.Box
@@ -17,9 +16,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
-import com.anthropic.cloud.data.registry.RegistryUrls
-import com.anthropic.cloud.ui.component.markdown.MarkdownContent
-import com.anthropic.cloud.ui.component.material.ExpressiveDialog
 
 @Composable
 fun LoadingDialogMaterial(

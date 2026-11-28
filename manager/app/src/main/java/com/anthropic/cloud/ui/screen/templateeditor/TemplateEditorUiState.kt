@@ -1,8 +1,6 @@
 package com.anthropic.cloud.ui.screen.templateeditor
 
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.data.model.TemplateInfo
 
 @Immutable
 data class TemplateEditorUiState(

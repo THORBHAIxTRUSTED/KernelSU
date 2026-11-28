@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.modulerepo
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -73,28 +74,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.RepoModule
-import com.anthropic.cloud.data.model.RepoRelease
-import com.anthropic.cloud.ui.component.ListPopupDefaults
-import com.anthropic.cloud.ui.component.ScrollToTopOnChange
-import com.anthropic.cloud.ui.component.SearchStatus
-import com.anthropic.cloud.ui.component.dialog.ConfirmDialogHandle
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.component.markdown.GithubMarkdown
-import com.anthropic.cloud.ui.component.miuix.SearchBarFake
-import com.anthropic.cloud.ui.component.miuix.SearchBox
-import com.anthropic.cloud.ui.component.miuix.SearchPager
-import com.anthropic.cloud.ui.component.miuix.deferredTopPadding
-import com.anthropic.cloud.ui.screen.module.ExpandableDescriptionText
-import com.anthropic.cloud.ui.screen.scriptrun.lastRunText
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.theme.LocalModuleDescriptionMaxLines
-import com.anthropic.cloud.ui.theme.isInDarkTheme
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.isDownloadAvailable
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
-import com.anthropic.cloud.ui.util.rememberContentReady
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.CircularProgressIndicator
 import top.yukonga.miuix.kmp.basic.DropdownImpl

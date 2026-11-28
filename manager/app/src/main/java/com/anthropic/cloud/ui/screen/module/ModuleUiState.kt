@@ -2,10 +2,6 @@ package com.anthropic.cloud.ui.screen.module
 
 import android.net.Uri
 import androidx.compose.runtime.Immutable
-import com.anthropic.cloud.data.registry.ExpectedFile
-import com.anthropic.cloud.data.model.Module
-import com.anthropic.cloud.data.model.ModuleUpdateInfo
-import com.anthropic.cloud.ui.component.SearchStatus
 
 sealed interface ModuleConfirmRequest {
     data class Update(

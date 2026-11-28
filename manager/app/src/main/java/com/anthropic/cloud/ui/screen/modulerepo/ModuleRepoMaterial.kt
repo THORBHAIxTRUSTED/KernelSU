@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.modulerepo
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -98,28 +99,6 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.RepoModule
-import com.anthropic.cloud.data.model.RepoRelease
-import com.anthropic.cloud.ui.component.ScrollToTopOnChange
-import com.anthropic.cloud.ui.component.dialog.ConfirmDialogHandle
-import com.anthropic.cloud.ui.component.dialog.rememberConfirmDialog
-import com.anthropic.cloud.ui.component.markdown.GithubMarkdown
-import com.anthropic.cloud.ui.component.material.ExpressiveScaffold
-import com.anthropic.cloud.ui.component.material.ExpressiveTabRow
-import com.anthropic.cloud.ui.component.material.SearchAppBar
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedItemContainer
-import com.anthropic.cloud.ui.component.material.SegmentedListItem
-import com.anthropic.cloud.ui.component.material.TonalCard
-import com.anthropic.cloud.ui.component.material.TopBarBackButton
-import com.anthropic.cloud.ui.component.material.expressiveTopAppBarColors
-import com.anthropic.cloud.ui.component.statustag.StatusTag
-import com.anthropic.cloud.ui.screen.module.ExpandableDescriptionText
-import com.anthropic.cloud.ui.screen.scriptrun.lastRunText
-import com.anthropic.cloud.ui.theme.LocalModuleDescriptionMaxLines
-import com.anthropic.cloud.ui.util.isDownloadAvailable
-import com.anthropic.cloud.ui.util.rememberContentReady
 import top.yukonga.miuix.kmp.utils.PagerNavigationSpringSpec
 import java.text.NumberFormat
 

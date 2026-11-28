@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.screen.appprofile
+import com.anthropic.cloud.R
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
@@ -47,22 +48,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.AppIconImage
-import com.anthropic.cloud.ui.component.ListPopupDefaults
-import com.anthropic.cloud.ui.component.miuix.DropdownItem
-import com.anthropic.cloud.ui.component.profile.AppProfileConfig
-import com.anthropic.cloud.ui.component.profile.RootProfileConfig
-import com.anthropic.cloud.ui.component.profile.TemplateConfig
-import com.anthropic.cloud.ui.component.statustag.StatusTag
-import com.anthropic.cloud.ui.theme.LocalEnableBlur
-import com.anthropic.cloud.ui.util.BlurredBar
-import com.anthropic.cloud.ui.util.listAppProfileTemplates
-import com.anthropic.cloud.ui.util.ownerNameForUid
-import com.anthropic.cloud.ui.util.rememberBlurBackdrop
-import com.anthropic.cloud.ui.util.setSepolicy
-import com.anthropic.cloud.ui.viewmodel.SuperUserViewModel
 import top.yukonga.miuix.kmp.basic.BasicComponent
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.Icon
@@ -354,7 +339,7 @@ private fun AppProfileInner(
                     Mode.Template -> {
                         if (templates.isNotEmpty()) {
                             val selected = profile.rootTemplate ?: templates[0]
-                            val info = com.anthropic.cloud.ui.viewmodel.getTemplateInfoById(selected)
+                            val info = me.weishu.kernelsu.ui.viewmodel.getTemplateInfoById(selected)
                             if (info != null && setSepolicy(selected, info.rules.joinToString("\n"))) {
                                 onProfileChange(
                                     profile.copy(

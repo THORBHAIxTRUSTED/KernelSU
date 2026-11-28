@@ -2,9 +2,6 @@ package com.anthropic.cloud.ui.component.profile
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.ui.LocalUiMode
-import com.anthropic.cloud.ui.UiMode
 
 @Composable
 fun AppProfileConfig(

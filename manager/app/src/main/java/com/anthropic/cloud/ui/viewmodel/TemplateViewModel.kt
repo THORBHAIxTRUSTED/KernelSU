@@ -8,13 +8,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.Natives
-import com.anthropic.cloud.data.repository.TemplateRepository
-import com.anthropic.cloud.data.repository.TemplateRepositoryImpl
-import com.anthropic.cloud.profile.Capabilities
-import com.anthropic.cloud.profile.Groups
-import com.anthropic.cloud.ui.screen.template.TemplateUiState
-import com.anthropic.cloud.ui.util.getAppProfileTemplate
 import org.json.JSONArray
 import org.json.JSONObject
 import java.text.Collator
@@ -26,7 +19,7 @@ class TemplateViewModel(
     private val repo: TemplateRepository = TemplateRepositoryImpl()
 ) : ViewModel() {
 
-    typealias TemplateInfo = com.anthropic.cloud.data.model.TemplateInfo
+    typealias TemplateInfo = me.weishu.kernelsu.data.model.TemplateInfo
 
     private val _uiState = MutableStateFlow(TemplateUiState())
     val uiState: StateFlow<TemplateUiState> = _uiState.asStateFlow()
@@ -80,9 +73,9 @@ class TemplateViewModel(
     }
 }
 
-fun getTemplateInfoById(id: String): com.anthropic.cloud.data.model.TemplateInfo? {
+fun getTemplateInfoById(id: String): me.weishu.kernelsu.data.model.TemplateInfo? {
     return runCatching {
-        com.anthropic.cloud.data.model.TemplateInfo.fromJSON(JSONObject(getAppProfileTemplate(id)))
+        me.weishu.kernelsu.data.model.TemplateInfo.fromJSON(JSONObject(getAppProfileTemplate(id)))
     }.onFailure {
         Log.e(TAG, "ignore invalid template: $it", it)
     }.getOrNull()

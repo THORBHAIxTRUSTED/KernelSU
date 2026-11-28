@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.webui
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.app.Activity
@@ -21,13 +22,6 @@ import androidx.webkit.WebViewAssetLoader
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
-import com.anthropic.cloud.R
-import com.anthropic.cloud.data.model.AppInfo
-import com.anthropic.cloud.data.repository.ModuleRepositoryImpl
-import com.anthropic.cloud.ui.util.AppIconCache
-import com.anthropic.cloud.ui.util.createRootShell
-import com.anthropic.cloud.ui.util.withMainUserUid
-import com.anthropic.cloud.ui.viewmodel.SuperUserViewModel
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 import java.io.File

@@ -1,4 +1,5 @@
 package com.anthropic.cloud.ui.component.choosekmidialog
+import com.anthropic.cloud.R
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -14,11 +15,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.anthropic.cloud.R
-import com.anthropic.cloud.ui.component.material.SegmentedColumn
-import com.anthropic.cloud.ui.component.material.SegmentedRadioItem
-import com.anthropic.cloud.ui.util.getCurrentKmi
-import com.anthropic.cloud.ui.util.getSupportedKmis
 
 @Composable
 fun ChooseKmiDialogMaterial(
