@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.modulerepo
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -73,7 +74,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.model.RepoModule
 import me.weishu.kernelsu.data.model.RepoRelease
 import me.weishu.kernelsu.ui.component.ListPopupDefaults

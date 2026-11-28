@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.install
+import com.anthropic.cloud.R
 
 import android.app.Activity
 import android.content.Intent
@@ -22,7 +23,6 @@ import androidx.lifecycle.compose.dropUnlessResumed
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.getKernelVersion
 import me.weishu.kernelsu.ui.LocalUiMode
 import me.weishu.kernelsu.ui.UiMode

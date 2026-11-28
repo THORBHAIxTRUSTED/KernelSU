@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.util.module
+import com.anthropic.cloud.R
 
 import android.app.AppOpsManager
 import android.content.ComponentName
@@ -22,7 +23,6 @@ import com.topjohnwu.superuser.io.SuFile
 import com.topjohnwu.superuser.io.SuFileInputStream
 import me.weishu.kernelsu.MainActivityKowsu
 import me.weishu.kernelsu.MainActivityOfficial
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.repository.SettingsRepositoryImpl
 import me.weishu.kernelsu.ui.screen.module.ShortcutType
 import me.weishu.kernelsu.ui.util.getRootShell

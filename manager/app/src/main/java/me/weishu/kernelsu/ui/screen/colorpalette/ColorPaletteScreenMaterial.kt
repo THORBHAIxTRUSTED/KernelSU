@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.colorpalette
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.content.ComponentName
@@ -92,7 +93,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.component.bottombar.useNavigationRail
 import me.weishu.kernelsu.ui.component.material.ExpressiveScaffold
 import me.weishu.kernelsu.ui.component.material.ExpressiveToggleButton

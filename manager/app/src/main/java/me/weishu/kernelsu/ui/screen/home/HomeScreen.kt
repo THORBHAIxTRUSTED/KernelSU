@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.home
+import com.anthropic.cloud.R
 
 import android.content.Intent
 import android.widget.Toast
@@ -20,7 +21,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.magica.MagicaService
 import me.weishu.kernelsu.ui.LocalUiMode
 import me.weishu.kernelsu.ui.UiMode

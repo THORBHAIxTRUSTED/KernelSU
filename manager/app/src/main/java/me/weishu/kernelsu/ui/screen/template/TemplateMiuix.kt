@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.template
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import androidx.compose.animation.core.animateDpAsState
@@ -60,7 +61,6 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.model.TemplateInfo
 import me.weishu.kernelsu.ui.component.ListPopupDefaults
 import me.weishu.kernelsu.ui.component.miuix.DropdownItem

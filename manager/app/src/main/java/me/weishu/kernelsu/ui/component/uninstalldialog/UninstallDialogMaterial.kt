@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.component.uninstalldialog
+import com.anthropic.cloud.R
 
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
@@ -9,7 +10,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.component.dialog.rememberConfirmDialog
 import me.weishu.kernelsu.ui.component.material.SegmentedColumn
 import me.weishu.kernelsu.ui.component.material.SegmentedListItem

@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.util
+import com.anthropic.cloud.R
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -23,7 +24,6 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.registry.DownloadVerificationException
 import me.weishu.kernelsu.data.registry.ExpectedFile
 import me.weishu.kernelsu.data.registry.RegistryDownloadStore

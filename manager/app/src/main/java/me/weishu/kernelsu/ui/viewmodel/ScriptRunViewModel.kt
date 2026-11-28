@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.viewmodel
+import com.anthropic.cloud.R
 
 import android.util.Log
 import androidx.lifecycle.ViewModel
@@ -12,7 +13,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.registry.DownloadVerificationException
 import me.weishu.kernelsu.data.script.ReleasedException
 import me.weishu.kernelsu.data.script.ScriptCommand

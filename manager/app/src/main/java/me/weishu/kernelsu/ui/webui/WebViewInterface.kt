@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.webui
+import com.anthropic.cloud.R
 
 import android.app.Activity
 import android.app.NotificationChannel
@@ -31,7 +32,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.util.DownloadManager
 import me.weishu.kernelsu.ui.util.DownloadService
 import me.weishu.kernelsu.ui.util.createRootShell

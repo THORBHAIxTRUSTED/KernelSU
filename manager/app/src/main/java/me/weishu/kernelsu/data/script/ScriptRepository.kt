@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.data.script
+import com.anthropic.cloud.BuildConfig
 
 import android.content.ContentResolver
 import android.content.Context
@@ -15,7 +16,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.BuildConfig
 import me.weishu.kernelsu.Natives
 import me.weishu.kernelsu.data.registry.DownloadVerificationException
 import me.weishu.kernelsu.data.registry.RegistryDownloadStore

@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.executemoduleaction
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import androidx.activity.compose.BackHandler
@@ -47,7 +48,6 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.component.KeyEventBlocker
 import me.weishu.kernelsu.ui.component.material.ExpressiveScaffold
 import me.weishu.kernelsu.ui.component.material.SnackBarHost

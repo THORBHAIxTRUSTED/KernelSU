@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.template
+import com.anthropic.cloud.R
 
 import android.content.ClipData
 import androidx.compose.material3.SnackbarHostState
@@ -15,7 +16,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.compose.dropUnlessResumed
 import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.LocalUiMode
 import me.weishu.kernelsu.ui.UiMode
 import me.weishu.kernelsu.ui.navigation3.LocalNavigator

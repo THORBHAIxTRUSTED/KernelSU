@@ -1,7 +1,7 @@
 package me.weishu.kernelsu.ui.screen.module
+import com.anthropic.cloud.R
 
 import androidx.annotation.StringRes
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.model.Module
 
 /** Message for a module whose preinit actions will not run on the next boot, null otherwise. */

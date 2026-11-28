@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.home
+import com.anthropic.cloud.R
 
 import android.os.Build
 import androidx.compose.animation.AnimatedVisibility
@@ -65,7 +66,6 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import me.weishu.kernelsu.KernelVersion
 import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.component.WarningLevel
 import me.weishu.kernelsu.ui.component.dialog.rememberConfirmDialog
 import me.weishu.kernelsu.ui.component.material.ExpressiveScaffold

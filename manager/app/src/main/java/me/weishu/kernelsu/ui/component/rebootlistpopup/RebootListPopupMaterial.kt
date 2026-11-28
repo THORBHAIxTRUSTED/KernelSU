@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.component.rebootlistpopup
+import com.anthropic.cloud.R
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.PowerSettingsNew
@@ -15,7 +16,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.res.stringResource
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.component.KsuIsValid
 
 @Composable

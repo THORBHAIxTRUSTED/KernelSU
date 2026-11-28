@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.executemoduleaction
+import com.anthropic.cloud.R
 
 import android.os.Environment
 import android.os.Handler
@@ -12,7 +13,6 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.repository.ModuleRepositoryImpl
 import me.weishu.kernelsu.ui.util.runModuleAction
 import java.io.File

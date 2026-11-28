@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.util
+import com.anthropic.cloud.BuildConfig
 
 import android.content.ContentResolver
 import android.content.Context
@@ -17,7 +18,6 @@ import com.topjohnwu.superuser.io.SuFile
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.parcelize.Parcelize
-import me.weishu.kernelsu.BuildConfig
 import me.weishu.kernelsu.Natives
 import me.weishu.kernelsu.core.tasks.BootKernelVersion
 import me.weishu.kernelsu.core.tasks.ExtractImage

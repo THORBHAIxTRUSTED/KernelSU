@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.modulerepo
+import com.anthropic.cloud.R
 
 import android.content.Context
 import android.graphics.BitmapFactory
@@ -30,7 +31,6 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.model.RepoRelease
 import me.weishu.kernelsu.data.registry.DownloadVerificationException
 import me.weishu.kernelsu.data.registry.ExpectedFile

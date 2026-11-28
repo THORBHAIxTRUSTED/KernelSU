@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.webui
+import com.anthropic.cloud.R
 
 import android.content.Intent
 import androidx.activity.result.ActivityResultLauncher
@@ -14,7 +15,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import me.weishu.kernelsu.R
 
 @Composable
 fun HandleWebUIEventMaterial(

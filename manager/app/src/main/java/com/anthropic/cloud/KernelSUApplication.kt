@@ -1,4 +1,5 @@
 package com.anthropic.cloud
+import com.anthropic.cloud.BuildConfig
 
 import android.app.Application
 import android.content.pm.ApplicationInfo

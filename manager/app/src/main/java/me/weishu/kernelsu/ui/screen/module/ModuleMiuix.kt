@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.screen.module
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.app.Activity.RESULT_OK
@@ -99,7 +100,6 @@ import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.model.Module
 import me.weishu.kernelsu.data.model.ModuleUpdateInfo
 import me.weishu.kernelsu.data.repository.isSoftRebootPreferred

@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.util
+import com.anthropic.cloud.R
 
 import android.annotation.SuppressLint
 import android.os.Build

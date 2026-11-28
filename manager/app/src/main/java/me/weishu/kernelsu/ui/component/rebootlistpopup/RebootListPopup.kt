@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.component.rebootlistpopup
+import com.anthropic.cloud.R
 
 import android.content.Context
 import android.os.Build
@@ -9,7 +10,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.LocalUiMode
 import me.weishu.kernelsu.ui.UiMode
 import me.weishu.kernelsu.ui.component.dialog.rememberConfirmDialog

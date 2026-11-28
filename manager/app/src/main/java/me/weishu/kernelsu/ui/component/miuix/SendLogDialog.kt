@@ -1,4 +1,6 @@
 package me.weishu.kernelsu.ui.component.miuix
+import com.anthropic.cloud.R
+import com.anthropic.cloud.BuildConfig
 
 import android.content.Intent
 import android.net.Uri
@@ -24,8 +26,6 @@ import androidx.core.content.FileProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import me.weishu.kernelsu.BuildConfig
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.component.dialog.LoadingDialogHandle
 import me.weishu.kernelsu.ui.util.getBugreportFile
 import top.yukonga.miuix.kmp.basic.Icon

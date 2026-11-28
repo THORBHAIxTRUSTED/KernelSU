@@ -1,9 +1,9 @@
 package me.weishu.kernelsu.ui.util
+import com.anthropic.cloud.R
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.theme.LocalEnableOfficialLauncher
 
 object AppInfo {

@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.component.bottombar
+import com.anthropic.cloud.R
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -22,7 +23,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.ui.LocalMainPagerState
 import me.weishu.kernelsu.ui.component.FloatingBottomBar
 import me.weishu.kernelsu.ui.component.FloatingBottomBarItem

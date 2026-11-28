@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.webui
+import com.anthropic.cloud.R
 
 import android.content.Intent
 import androidx.activity.result.ActivityResultLauncher
@@ -18,7 +19,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import me.weishu.kernelsu.R
 import top.yukonga.miuix.kmp.basic.ButtonDefaults
 import top.yukonga.miuix.kmp.basic.Text
 import top.yukonga.miuix.kmp.basic.TextButton

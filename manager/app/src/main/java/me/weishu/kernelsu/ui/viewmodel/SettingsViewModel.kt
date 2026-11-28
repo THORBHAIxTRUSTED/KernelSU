@@ -1,4 +1,5 @@
 package me.weishu.kernelsu.ui.viewmodel
+import com.anthropic.cloud.R
 
 import android.system.OsConstants
 import android.widget.Toast
@@ -12,7 +13,6 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import me.weishu.kernelsu.Natives
-import me.weishu.kernelsu.R
 import me.weishu.kernelsu.data.repository.SettingsRepository
 import me.weishu.kernelsu.data.repository.SettingsRepositoryImpl
 import me.weishu.kernelsu.ksuApp
