@@ -55,9 +55,9 @@ jobs:
     - name: Fetch and checkout xxKSU
       run: |
         git config --unset-all http.https://github.com/.extraheader || true
-        git remote add xx https://github.com/backslashxx/KernelSU
-        git fetch xx master
-        git checkout xx/master
+        git remote add xx https://github.com/Najip/xxKSU
+        git fetch xx sync-mojito
+        git checkout xx/sync-mojito
 
         curl -sSL https://raw.githubusercontent.com/KOWX712/files/main/KowSU/xxksu.patch | patch -p1
 
