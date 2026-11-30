@@ -54,6 +54,7 @@ jobs:
 
     - name: Fetch and checkout xxKSU
       run: |
+        git config --unset-all http.https://github.com/.extraheader || true
         git remote add xx https://github.com/backslashxx/KernelSU
         git fetch xx master
         git checkout xx/master
