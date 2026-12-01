@@ -55,9 +55,12 @@ jobs:
     - name: Fetch and checkout xxKSU
       run: |
         git config --unset-all http.https://github.com/.extraheader || true
-        git remote add xx https://github.com/Najip/xxKSU
-        git fetch xx sync-mojito
-        git checkout xx/sync-mojito
+        XX_URL=https://github.com/Najip/xxKSU
+        XX_BRANCH=$(git ls-remote --symref "$XX_URL" HEAD | awk '/^ref:/{sub("refs/heads/","",$2); print $2}')
+        echo "xx backup branch: $XX_BRANCH"
+        git remote add xx "$XX_URL"
+        git fetch xx "$XX_BRANCH"
+        git checkout "xx/$XX_BRANCH"
 
         curl -sSL https://raw.githubusercontent.com/KOWX712/files/main/KowSU/xxksu.patch | patch -p1
 
@@ -79,7 +82,7 @@ jobs:
         # values when the caller doesn't provide them (e.g. non-PR builds).
         PACKAGE_NAME="${PACKAGE_NAME:-com.anthropic.claude}"
         EXPECTED_SIZE="${EXPECTED_SIZE:-0x375}"
-        EXPECTED_HASH="${EXPECTED_HASH:-484fcba6e6c43b1fb09700633bf2fb4758f13cb0b2f4457b80d075084b26c588}"
+        EXPECTED_HASH="${EXPECTED_HASH:-6e4522a0cda2940e26373702c73e7c03ace75b06ca67b68f1805599b70763693}"
 
         EXTRA_ARGS="KSU_PACKAGE_NAME=$PACKAGE_NAME"
         EXTRA_ARGS="$EXTRA_ARGS KSU_EXPECTED_SIZE=$EXPECTED_SIZE"
