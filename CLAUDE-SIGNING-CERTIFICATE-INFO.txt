@@ -1,6 +1,6 @@
-Claude signing certificate (pair 65)
+Claude signing certificate (pair 66)
 Alias: Claude
 DER size: 885 bytes (0x375)
-SHA-256: e0427975d8f97b31c8ff424addcafa6718c07961557ffba10773035164d28dd2
+SHA-256: dad9fdddfef015194b0f29b2d2ef0597dbc27ea1981c09634d0d20c475e0e8a3
 Signature algorithm: SHA256withRSA
 Public key: RSA 2048-bit
