@@ -344,7 +344,7 @@ private fun StatusCard(
                                         if (state.showCustomLkmBadge) {
                                             Spacer(Modifier.width(8.dp))
                                             StatusTag(
-                                                label = state.customLkmBadgeLabel ?: stringResource(R.string.home_lkm_custom),
+                                                label = stringResource(R.string.home_lkm_custom),
                                                 contentColor = if (isDynamicColor) {
                                                     colorScheme.onTertiaryContainer
                                                 } else if (isInDarkTheme()) {
@@ -694,7 +694,6 @@ private fun previewHomeScreenState(
     ksuVersion = ksuVersion,
     lkmMode = lkmMode,
     isLkmBundled = lkmMode == true,
-    lkmVariant = null,
     isManager = true,
     isManagerPrBuild = false,
     isKernelPrBuild = false,
