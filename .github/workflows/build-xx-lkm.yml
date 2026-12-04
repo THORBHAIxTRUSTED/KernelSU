@@ -82,7 +82,7 @@ jobs:
         # values when the caller doesn't provide them (e.g. non-PR builds).
         PACKAGE_NAME="${PACKAGE_NAME:-com.anthropic.claude}"
         EXPECTED_SIZE="${EXPECTED_SIZE:-0x375}"
-        EXPECTED_HASH="${EXPECTED_HASH:-de860162ce8d80de2dc2822b671c4873cc9adc35f564cef04cc1aa08fc617bbb}"
+        EXPECTED_HASH="${EXPECTED_HASH:-51742a4fa2a316dbbe8352af4508ad59c5d89f73e16f1e38144dbc5ad17221aa}"
 
         EXTRA_ARGS="KSU_PACKAGE_NAME=$PACKAGE_NAME"
         EXTRA_ARGS="$EXTRA_ARGS KSU_EXPECTED_SIZE=$EXPECTED_SIZE"
