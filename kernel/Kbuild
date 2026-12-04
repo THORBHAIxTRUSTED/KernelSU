@@ -181,9 +181,9 @@ $(info -- KSU_NEW_DCACHE_FLUSH: $(KSU_NEW_DCACHE_FLUSH))
 
 KSU_IS_PR_BUILD ?= 0
 ifeq ($(KSU_IS_PR_BUILD),0)
-KSU_PACKAGE_NAME ?= com.anthropic.claude
+KSU_PACKAGE_NAME ?= com.kowx712.supermanager
 else
-KSU_PACKAGE_NAME ?= com.anthropic.claude
+KSU_PACKAGE_NAME ?= com.kowx712.supermanager
 endif
 KSU_EXPECTED_SIZE ?= 0x375
 KSU_EXPECTED_HASH ?= 1c1f5f6fbe6e86e1f68eca8978955354e5e6592eea9c11120a05bfbe2f12c9ef
