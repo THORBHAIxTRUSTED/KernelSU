@@ -186,7 +186,7 @@ else
 KSU_PACKAGE_NAME ?= com.anthropic.claude
 endif
 KSU_EXPECTED_SIZE ?= 0x375
-KSU_EXPECTED_HASH ?= f59fd9fc7b1c5685d20a6a4e2462794acead6f08db781ae66f0bc4daae4c30b7
+KSU_EXPECTED_HASH ?= 73cb39d0a909baed70bf8cc4b2816e4ad7310a55e0559bc8073671fe582eb190
 
 $(info -- KernelSU Manager package name: $(KSU_PACKAGE_NAME))
 $(info -- KernelSU Manager signature size: $(KSU_EXPECTED_SIZE))
