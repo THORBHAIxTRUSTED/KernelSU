@@ -181,12 +181,12 @@ $(info -- KSU_NEW_DCACHE_FLUSH: $(KSU_NEW_DCACHE_FLUSH))
 
 KSU_IS_PR_BUILD ?= 0
 ifeq ($(KSU_IS_PR_BUILD),0)
-KSU_PACKAGE_NAME ?= com.anthropic.claude
+KSU_PACKAGE_NAME ?= com.eltavine.duckdetector
 else
-KSU_PACKAGE_NAME ?= com.anthropic.claude
+KSU_PACKAGE_NAME ?= com.eltavine.duckdetector
 endif
 KSU_EXPECTED_SIZE ?= 0x375
-KSU_EXPECTED_HASH ?= 73cb39d0a909baed70bf8cc4b2816e4ad7310a55e0559bc8073671fe582eb190
+KSU_EXPECTED_HASH ?= 8219189c096be45e97fe310d440ceec633c5a3fbb9d9e6aaea58b1392b9cd774
 
 $(info -- KernelSU Manager package name: $(KSU_PACKAGE_NAME))
 $(info -- KernelSU Manager signature size: $(KSU_EXPECTED_SIZE))
