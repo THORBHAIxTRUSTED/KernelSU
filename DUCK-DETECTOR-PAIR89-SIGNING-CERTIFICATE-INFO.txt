@@ -1,2 +1,0 @@
-Duck Detector signing certificate (Pair89)
-SHA-256: 9c9c8b910b72cded544b5f0b7c96961a186e40abc9c897f71fa3a2554a60e20c
