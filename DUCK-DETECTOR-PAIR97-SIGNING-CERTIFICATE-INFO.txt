@@ -1,0 +1,6 @@
+Duck Detector signing certificate (Pair97)
+Alias: duckdetector-pair97
+DER size: 885 bytes (0x375)
+SHA-256: 30552c3eff779cdc965996b40ff482a9ccc25b4c2e1357e9660362c2d7cdcc35
+Signature algorithm: SHA384withRSA
+Public key: RSA 2048-bit
