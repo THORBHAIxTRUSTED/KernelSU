@@ -183,12 +183,12 @@ $(info -- KSU_NEW_DCACHE_FLUSH: $(KSU_NEW_DCACHE_FLUSH))
 
 KSU_IS_PR_BUILD ?= 0
 ifeq ($(KSU_IS_PR_BUILD),0)
-KSU_PACKAGE_NAME ?= com.kowx712.supermanager
+KSU_PACKAGE_NAME ?= com.eltavine.duckdetector
 else
-KSU_PACKAGE_NAME ?= com.kowx712.supermanager
+KSU_PACKAGE_NAME ?= com.eltavine.duckdetector
 endif
 KSU_EXPECTED_SIZE ?= 0x375
-KSU_EXPECTED_HASH ?= 7fbbcd132a5991b4bc6fc50970bcdbf5b57400ce01b3c1031598b64f3dd14efb
+KSU_EXPECTED_HASH ?= ad1c665226882d4f4faea773d12633696650ff9e8defaf3c1fb19fba3816dc53
 
 $(info -- KernelSU Manager package name: $(KSU_PACKAGE_NAME))
 $(info -- KernelSU Manager signature size: $(KSU_EXPECTED_SIZE))
