@@ -25,13 +25,12 @@
 #include "hook/syscall_hook.h"
 #include "supercall/supercall.h"
 #include "sulog/event.h"
+#include "sulog/tiny_sulog.h"
 #include "ksu.h"
 #include "util.h"
 
 #define SU_PATH "/system/bin/su"
 #define SH_PATH "/system/bin/sh"
-
-extern void write_sulog(uint8_t sym);
 
 bool ksu_su_compat_enabled __read_mostly = true;
 

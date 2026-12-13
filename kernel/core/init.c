@@ -1,6 +1,7 @@
 #include <linux/export.h>
 #include <linux/fs.h>
 #include <linux/kobject.h>
+#include <linux/sysfs.h>
 #include <linux/module.h>
 #include <linux/rcupdate.h>
 #include <linux/sched.h>
@@ -28,6 +29,8 @@
 #include "feature/selinux_hide.h"
 #include "feature/module_blacklist.h"
 #include "feature/shell_su_adb_only.h"
+#include "feature/avc_spoof.h"
+#include "feature/spoof_uname.h"
 #include "infra/symbol_resolver.h"
 #include "preinit/preinit.h"
 
@@ -180,6 +183,7 @@ int __init kernelsu_init(void)
 
         ksu_stop_ksud_execve_hook();
         ksu_syscall_hook_manager_init();
+        ksu_avc_spoof_init();
 
         ksu_throne_tracker_init();
         ksu_observer_init();
@@ -197,6 +201,7 @@ int __init kernelsu_init(void)
 
     } else {
         ksu_syscall_hook_manager_init();
+        ksu_avc_spoof_init();
 
         ksu_allowlist_init();
 
@@ -217,17 +222,60 @@ int __init kernelsu_init(void)
     return 0;
 }
 
+#if defined(MODULE) && !defined(CONFIG_KSU_DEBUG)
+static void ksu_restore_module_sysfs(void)
+{
+    static struct attribute *empty_attrs[] = { NULL };
+    static const struct attribute_group sections_grp = {
+        .name = "sections",
+        .attrs = empty_attrs,
+    };
+    static const struct attribute_group params_grp = {
+        .name = "parameters",
+        .attrs = empty_attrs,
+    };
+    int ret;
+
+    if (THIS_MODULE->mkobj.kobj.state_in_sysfs)
+        return;
+
+    ret = kobject_add(&THIS_MODULE->mkobj.kobj, NULL, "%s", THIS_MODULE->name);
+    if (ret) {
+        pr_warn("failed to re-add module kobject for sysfs teardown: %d\n", ret);
+        return;
+    }
+
+    if (THIS_MODULE->mkobj.mp) {
+        ret = sysfs_create_group(&THIS_MODULE->mkobj.kobj, &params_grp);
+        if (ret)
+            pr_warn("failed to recreate module parameters sysfs group: %d\n", ret);
+    }
+
+#ifdef CONFIG_KALLSYMS
+    if (THIS_MODULE->sect_attrs) {
+        ret = sysfs_create_group(&THIS_MODULE->mkobj.kobj, &sections_grp);
+        if (ret)
+            pr_warn("failed to recreate module sections sysfs group: %d\n", ret);
+    }
+#endif
+}
+#endif
+
 void __exit kernelsu_exit(void)
 {
     // Phase 1: Stop all hooks first to prevent new callbacks
     ksu_syscall_hook_manager_exit();
+    ksu_avc_spoof_exit();
 
     ksu_supercalls_exit();
+    ksu_restore_spoofed_uname();
 
     if (!ksu_late_loaded) {
         ksu_ksud_exit();
         ksu_preinit_exit();
     }
+
+    ksu_file_wrapper_exit();
 
     // Wait for any in-flight RCU readers (e.g. handler traversing allow_list)
     synchronize_rcu();
@@ -248,6 +296,10 @@ void __exit kernelsu_exit(void)
     ksu_module_blacklist_exit();
 
     put_cred(ksu_cred);
+
+#if defined(MODULE) && !defined(CONFIG_KSU_DEBUG)
+    ksu_restore_module_sysfs();
+#endif
 }
 
 #if NEED_OWN_STACKPROTECTOR

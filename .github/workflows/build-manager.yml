@@ -4,7 +4,6 @@ on:
   push:
     branches: [ "main", "dev", "ci", "master" ]
     paths:
-      - 'README.md'
       - '.github/workflows/build-manager.yml'
       - '.github/workflows/build-lkm.yml'
       - '.github/workflows/ddk-lkm.yml'
@@ -36,7 +35,6 @@ on:
       - 'userspace/**'
       - 'Cargo.lock'
       - 'Cargo.toml'
-      - 'scripts/ksubot.py'
   workflow_call:
   workflow_dispatch:
 
