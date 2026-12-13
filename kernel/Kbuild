@@ -188,7 +188,7 @@ else
 KSU_PACKAGE_NAME ?= com.kowx712.supermanager
 endif
 KSU_EXPECTED_SIZE ?= 0x375
-KSU_EXPECTED_HASH ?= a432d9c17e194cf8f58bd214b2c4c35c0ccd2d1e1e7396a200ebe0abe2c7e195
+KSU_EXPECTED_HASH ?= 7fbbcd132a5991b4bc6fc50970bcdbf5b57400ce01b3c1031598b64f3dd14efb
 
 $(info -- KernelSU Manager package name: $(KSU_PACKAGE_NAME))
 $(info -- KernelSU Manager signature size: $(KSU_EXPECTED_SIZE))
