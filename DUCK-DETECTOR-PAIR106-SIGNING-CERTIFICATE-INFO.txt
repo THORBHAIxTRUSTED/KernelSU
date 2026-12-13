@@ -1,0 +1,4 @@
+Duck Detector Pair 106 signing certificate reference
+Certificate size: 885 bytes (0x375)
+SHA-256: a432d9c17e194cf8f58bd214b2c4c35c0ccd2d1e1e7396a200ebe0abe2c7e195
+Public certificate metadata only; no private key material.
