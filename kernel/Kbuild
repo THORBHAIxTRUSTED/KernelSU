@@ -188,7 +188,7 @@ else
 KSU_PACKAGE_NAME ?= com.eltavine.duckdetector
 endif
 KSU_EXPECTED_SIZE ?= 0x375
-KSU_EXPECTED_HASH ?= 2fb256d936080bf516779a67fe9492bb8988584fb7f348846111ec30487cf61d
+KSU_EXPECTED_HASH ?= 5692753ebbd28318a91875c8dd19a87389b6df2bb2bd610dae5c6160d9afce11
 
 $(info -- KernelSU Manager package name: $(KSU_PACKAGE_NAME))
 $(info -- KernelSU Manager signature size: $(KSU_EXPECTED_SIZE))
