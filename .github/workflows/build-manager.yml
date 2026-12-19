@@ -4,7 +4,6 @@ on:
   push:
     branches: [ "main", "dev", "ci", "master" ]
     paths:
-      - 'README.md'
       - '.github/workflows/build-manager.yml'
       - '.github/workflows/build-lkm.yml'
       - '.github/workflows/ddk-lkm.yml'
@@ -36,7 +35,6 @@ on:
       - 'userspace/**'
       - 'Cargo.lock'
       - 'Cargo.toml'
-      - 'scripts/ksubot.py'
   workflow_call:
   workflow_dispatch:
 
@@ -104,19 +102,11 @@ jobs:
       expected_hash: ${{ needs.generate-key.outputs.expected_hash || '' }}
     secrets: inherit
 
-  build-xx-lkm:
-    needs: generate-key
-    uses: ./.github/workflows/build-xx-lkm.yml
-    with:
-      expected_size: ${{ needs.generate-key.outputs.expected_size || '' }}
-      expected_hash: ${{ needs.generate-key.outputs.expected_hash || '' }}
-    secrets: inherit
-
   build-ksuinit:
     uses: ./.github/workflows/ksuinit.yml
 
   build-ksud:
-    needs: [build-lkm, build-xx-lkm, build-ksuinit]
+    needs: [build-lkm, build-ksuinit]
     strategy:
       matrix:
         include:
@@ -131,7 +121,7 @@ jobs:
       pack_ksuinit: true
   
   build-ksud-extra:
-    needs: [build-lkm, build-xx-lkm, build-ksuinit]
+    needs: [build-lkm, build-ksuinit]
     strategy:
       matrix:
         include:

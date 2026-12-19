@@ -66,6 +66,7 @@ import androidx.compose.ui.unit.dp
 import me.weishu.kernelsu.KernelVersion
 import me.weishu.kernelsu.Natives
 import me.weishu.kernelsu.R
+import me.weishu.kernelsu.ui.component.WallpaperBackground
 import me.weishu.kernelsu.ui.component.WarningLevel
 import me.weishu.kernelsu.ui.component.dialog.rememberConfirmDialog
 import me.weishu.kernelsu.ui.component.material.ExpressiveScaffold
@@ -87,8 +88,10 @@ fun HomePagerMaterial(
 ) {
     val scrollBehavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior(rememberTopAppBarState())
 
+    WallpaperBackground {
     ExpressiveScaffold(
         topBar = { TopBar(appName = state.appName, scrollBehavior = scrollBehavior) },
+        containerColor = Color.Transparent,
         contentWindowInsets = WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal)
     ) { innerPadding ->
         Column(
@@ -149,6 +152,7 @@ fun HomePagerMaterial(
             )
         }
     }
+    }
 }
 
 @Composable
@@ -192,7 +196,7 @@ private fun TopBar(
     LargeFlexibleTopAppBar(
         title = { Text(appName) },
         actions = { RebootListPopup() },
-        colors = expressiveTopAppBarColors(),
+        colors = expressiveTopAppBarColors(containerColor = Color.Transparent),
         windowInsets = WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal),
         scrollBehavior = scrollBehavior
     )
@@ -291,7 +295,7 @@ private fun StatusCard(
                         if (state.showCustomLkmBadge) {
                             Spacer(Modifier.width(8.dp))
                             StatusTag(
-                                label = state.customLkmBadgeLabel ?: stringResource(R.string.home_lkm_custom),
+                                label = stringResource(R.string.home_lkm_custom),
                                 contentColor = MaterialTheme.colorScheme.onTertiaryContainer,
                                 backgroundColor = MaterialTheme.colorScheme.tertiaryContainer,
                             )
@@ -386,7 +390,7 @@ private fun ClassicStatusCard(
                     )
                     if (state.showCustomLkmBadge) {
                         StatusTag(
-                            label = state.customLkmBadgeLabel ?: stringResource(R.string.home_lkm_custom),
+                            label = stringResource(R.string.home_lkm_custom),
                             contentColor = MaterialTheme.colorScheme.onTertiaryContainer,
                             backgroundColor = MaterialTheme.colorScheme.tertiaryContainer,
                         )
@@ -825,7 +829,6 @@ private fun previewHomeScreenState(
     ksuVersion = ksuVersion,
     lkmMode = lkmMode,
     isLkmBundled = lkmMode == true,
-    lkmVariant = null,
     isManager = true,
     isManagerPrBuild = false,
     isKernelPrBuild = false,

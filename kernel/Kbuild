@@ -36,6 +36,7 @@ endif
 kernelsu-objs += policy/allowlist.o
 kernelsu-objs += policy/app_profile.o
 kernelsu-objs += policy/feature.o
+kernelsu-objs += policy/uid_policy.o
 
 kernelsu-objs += runtime/boot_event.o
 kernelsu-objs += runtime/ksud_integration.o
@@ -48,6 +49,7 @@ kernelsu-objs += selinux/sepolicy.o
 
 kernelsu-objs += sulog/event.o
 kernelsu-objs += sulog/fd.o
+kernelsu-objs += sulog/tiny_sulog.o
 
 kernelsu-objs += supercall/dispatch.o
 kernelsu-objs += supercall/perm.o
@@ -57,6 +59,8 @@ kernelsu-objs += feature/adb_root.o
 
 kernelsu-objs += feature/selinux_hide.o
 kernelsu-objs += feature/shell_su_adb_only.o
+kernelsu-objs += feature/avc_spoof.o
+kernelsu-objs += feature/spoof_uname.o
 
 ifdef KBUILD_EXTMOD
 ifeq ($(CONFIG_KSU_DISABLE_MANAGER),y)
@@ -72,8 +76,6 @@ ifeq ($(CONFIG_KSU_X86_PATCH_SYSCALL_DISPATCHER),y)
 ccflags-y += -DCONFIG_KSU_X86_PATCH_SYSCALL_DISPATCHER=1
 endif
 endif
-
-kernelsu-objs += extras.o
 
 ccflags-y += -I$(srctree)/security/selinux -I$(srctree)/security/selinux/include
 ccflags-y += -I$(objtree)/security/selinux -include $(srctree)/include/uapi/asm-generic/errno.h
@@ -181,12 +183,12 @@ $(info -- KSU_NEW_DCACHE_FLUSH: $(KSU_NEW_DCACHE_FLUSH))
 
 KSU_IS_PR_BUILD ?= 0
 ifeq ($(KSU_IS_PR_BUILD),0)
-KSU_PACKAGE_NAME ?= com.kowx712.supermanager
+KSU_PACKAGE_NAME ?= com.crex.nagendra
 else
-KSU_PACKAGE_NAME ?= com.kowx712.supermanager
+KSU_PACKAGE_NAME ?= com.crex.nagendra
 endif
-KSU_EXPECTED_SIZE ?= 0x375
-KSU_EXPECTED_HASH ?= 484fcba6e6c43b1fb09700633bf2fb4758f13cb0b2f4457b80d075084b26c588
+KSU_EXPECTED_SIZE ?= 0x0384
+KSU_EXPECTED_HASH ?= 84764d422370b4bf69ba577d516956fcfd9637c81a0ecf5f775bf32d17d248e3
 
 $(info -- KernelSU Manager package name: $(KSU_PACKAGE_NAME))
 $(info -- KernelSU Manager signature size: $(KSU_EXPECTED_SIZE))
